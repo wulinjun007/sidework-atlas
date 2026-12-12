@@ -95,6 +95,16 @@
       "check": "V01手机导航裁切定点修复",
       "status": "通过",
       "evidence": "390与320宽度下四个短标签完整可见，完整aria-label保留"
+    },
+    {
+      "check": "公开站全部24详情",
+      "status": "通过",
+      "evidence": "Chrome在GitHub Pages逐个打开O01至O24，详情模块均存在"
+    },
+    {
+      "check": "公开站中文搜索与组合筛选",
+      "status": "通过",
+      "evidence": "模板搜索2项；数字产品加优先验证后1项；重置恢复24项"
     }
   ],
   "allDetailRoutes": 24,
@@ -137,5 +147,7 @@
   "testChoices": "测试对照与收藏已通过界面清空，未作为用户选择保留",
   "viewport": "测试后已恢复默认",
   "readerStudy": "未进行真实目标读者试读",
-  "publicationPath": "https://wulinjun007.github.io/sidework-atlas/evolution/"
+  "publicationPath": "https://wulinjun007.github.io/sidework-atlas/evolution/",
+  "publicDetailRoutes": 24,
+  "publicResult": "线上交互通过；7个核心文件HTTP状态与哈希见deployment-verification.json"
 }
