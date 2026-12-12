@@ -1,0 +1,382 @@
+[
+  {
+    "label": "交易与本地经营系统",
+    "query": "topic:erp archived:false",
+    "date": "2026-12-13",
+    "ranking": "Star数降序；公开、非归档仓库；Star不是质量分数",
+    "url": "https://github.com/search?q=topic%3Aerp%20archived%3Afalse&type=repositories&s=stars&o=desc",
+    "totalCount": 6485,
+    "repos": [
+      {
+        "rank": 1,
+        "key": "odoo/odoo",
+        "url": "https://github.com/odoo/odoo",
+        "stars": 56459,
+        "description": "Odoo. Open Source Apps To Grow Your Business.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Odoo. Open Source Apps To Grow Your Business.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 2,
+        "key": "frappe/erpnext",
+        "url": "https://github.com/frappe/erpnext",
+        "stars": 42113,
+        "description": "Free and Open Source Enterprise Resource Planning (ERP)",
+        "license": "GPL-3.0",
+        "applicability": "候选用途：Free and Open Source Enterprise Resource Planning (ERP)。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 3,
+        "key": "aureuserp/aureuserp",
+        "url": "https://github.com/aureuserp/aureuserp",
+        "stars": 12434,
+        "description": "Free and Open Source ERP software",
+        "license": "MIT",
+        "applicability": "候选用途：Free and Open Source ERP software。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 4,
+        "key": "akaunting/akaunting",
+        "url": "https://github.com/akaunting/akaunting",
+        "stars": 10378,
+        "description": "Online Accounting Software",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Online Accounting Software。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 5,
+        "key": "grocy/grocy",
+        "url": "https://github.com/grocy/grocy",
+        "stars": 9749,
+        "description": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
+        "license": "MIT",
+        "applicability": "候选用途：ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 6,
+        "key": "idurar/idurar-erp-crm",
+        "url": "https://github.com/idurar/idurar-erp-crm",
+        "stars": 8997,
+        "description": "Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React",
+        "license": "AGPL-3.0",
+        "applicability": "候选用途：Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 7,
+        "key": "ever-co/gauzy",
+        "url": "https://github.com/ever-co/gauzy",
+        "stars": 8946,
+        "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
+        "license": "AGPL-3.0",
+        "applicability": "候选用途：Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 8,
+        "key": "Dolibarr/dolibarr",
+        "url": "https://github.com/Dolibarr/dolibarr",
+        "stars": 7963,
+        "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
+        "license": "GPL-3.0",
+        "applicability": "候选用途：Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 9,
+        "key": "jishenghua/jshERP",
+        "url": "https://github.com/jishenghua/jshERP",
+        "stars": 4779,
+        "description": "管伊佳ERP（原名华夏ERP）基于SpringBoot框架和SaaS模式，立志为中小企业提供开源好用的ERP软件，目前专注进销存+财务功能。主要模块有零售管理、采购管理、销售管理、仓库管理、财务管理、报表查询、系统管理等。支持预付款、收入支出、仓库调拨、组装拆卸、订单等特色功能。拥有库存状况、出入库统计等报表。同时对角色和权限进行了细致全面控制，精确到每个按钮和菜单。",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：管伊佳ERP（原名华夏ERP）基于SpringBoot框架和SaaS模式，立志为中小企业提供开源好用的ERP软件，目前专注进销存+财务功能。主要模块有零售管理、采购管理、销售管理、仓库管理、财务管理、报表查询、系统管理等。支持预付款、收入支出、仓库调拨、组装拆卸、订单等特色功能。拥有库存状况、出入库统计等报表。同时对角色和权限进行了细致全面控制，精确到每个按钮和菜单。。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 10,
+        "key": "crbnos/carbon",
+        "url": "https://github.com/crbnos/carbon",
+        "stars": 2891,
+        "description": "Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 11,
+        "key": "frappe/frappe_docker",
+        "url": "https://github.com/frappe/frappe_docker",
+        "stars": 2655,
+        "description": "Docker environment for developing, deploying, and running Frappe applications (ERPNext and custom apps) in production and development",
+        "license": "MIT",
+        "applicability": "候选用途：Docker environment for developing, deploying, and running Frappe applications (ERPNext and custom apps) in production and development。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 12,
+        "key": "metasfresh/metasfresh",
+        "url": "https://github.com/metasfresh/metasfresh",
+        "stars": 2480,
+        "description": "We do Open Source ERP - Fast, Flexible & Free Software to scale your Business.",
+        "license": null,
+        "applicability": "候选用途：We do Open Source ERP - Fast, Flexible & Free Software to scale your Business.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 13,
+        "key": "open-mercato/open-mercato",
+        "url": "https://github.com/open-mercato/open-mercato",
+        "stars": 2016,
+        "description": "The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code and Codex build features instead of re-deciding architecture. Start with 80% done.",
+        "license": "MIT",
+        "applicability": "候选用途：The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code and Codex build features instead of re-deciding architecture. Start with 80% done.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 14,
+        "key": "FJ-OMS/oms-erp",
+        "url": "https://github.com/FJ-OMS/oms-erp",
+        "stars": 1933,
+        "description": "一站式全渠道业务中台系统包括订单管理系统OMS/电商ERP、库存WMS统一管理系统和SAP财务管理系统等，实现快速部署，并帮助企业后续自主进行开发迭代，实现数字化转型，并有多个经典案例。中台系统包括：通用业务中台、强大的技术中台Springcloud/Istio、后续开发方案的设计，技术(K8S,SERVERLESS)及管理人员的培训等。",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：一站式全渠道业务中台系统包括订单管理系统OMS/电商ERP、库存WMS统一管理系统和SAP财务管理系统等，实现快速部署，并帮助企业后续自主进行开发迭代，实现数字化转型，并有多个经典案例。中台系统包括：通用业务中台、强大的技术中台Springcloud/Istio、后续开发方案的设计，技术(K8S,SERVERLESS)及管理人员的培训等。。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 15,
+        "key": "datadrivenconstruction/OpenConstructionERP",
+        "url": "https://github.com/datadrivenconstruction/OpenConstructionERP",
+        "stars": 1640,
+        "description": "Open-source construction ERP - BOQ, PDF/CAD/BIM takeoff, AI cost matching, 293 guided cases. 120,000+ priced positions, 44 languages, 190+ modules, cost data for 40+ markets. AGPL-3.0. pip install openconstructionerp",
+        "license": "AGPL-3.0",
+        "applicability": "候选用途：Open-source construction ERP - BOQ, PDF/CAD/BIM takeoff, AI cost matching, 293 guided cases. 120,000+ priced positions, 44 languages, 190+ modules, cost data for 40+ markets. AGPL-3.0. pip install openconstructionerp。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 16,
+        "key": "steedos/steedos-platform",
+        "url": "https://github.com/steedos/steedos-platform",
+        "stars": 1591,
+        "description": "The AI-Native Infrastructure for Enterprise Apps. Powered by ObjectStack (ObjectQL, ObjectOS, Object UI). Turn Prompts into Enterprise Software.",
+        "license": "AGPL-3.0",
+        "applicability": "候选用途：The AI-Native Infrastructure for Enterprise Apps. Powered by ObjectStack (ObjectQL, ObjectOS, Object UI). Turn Prompts into Enterprise Software.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 17,
+        "key": "andrewdwallo/erpsaas",
+        "url": "https://github.com/andrewdwallo/erpsaas",
+        "stars": 1482,
+        "description": "A Laravel and Filament-powered accounting platform featuring full double-entry accrual accounting, delivering modern automation for professional financial management.",
+        "license": "MIT",
+        "applicability": "候选用途：A Laravel and Filament-powered accounting platform featuring full double-entry accrual accounting, delivering modern automation for professional financial management.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 18,
+        "key": "osbzr/gooderp_addons",
+        "url": "https://github.com/osbzr/gooderp_addons",
+        "stars": 1340,
+        "description": "可能是中国用户数最多的开源ERP",
+        "license": null,
+        "applicability": "候选用途：可能是中国用户数最多的开源ERP。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 19,
+        "key": "dromara/skyeye",
+        "url": "https://github.com/dromara/skyeye",
+        "stars": 1253,
+        "description": "智能办公OA系统[SpringBoot2-快速开发平台]，适用于医院，学校，中小型企业等机构的管理。Activiti5.22+动态表单实现零java代码即可做到复杂业务的流程实施，同时包含文件在线操作、日志、考勤、CRM、ERP进销存、项目、拖拽式生成问卷、日程、笔记、计划、行政等多种复杂业务功能。同时，可进行授权二开。",
+        "license": "MIT",
+        "applicability": "候选用途：智能办公OA系统[SpringBoot2-快速开发平台]，适用于医院，学校，中小型企业等机构的管理。Activiti5.22+动态表单实现零java代码即可做到复杂业务的流程实施，同时包含文件在线操作、日志、考勤、CRM、ERP进销存、项目、拖拽式生成问卷、日程、笔记、计划、行政等多种复杂业务功能。同时，可进行授权二开。。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 20,
+        "key": "OCA/web",
+        "url": "https://github.com/OCA/web",
+        "stars": 1251,
+        "description": "Odoo web client UI related addons",
+        "license": "AGPL-3.0",
+        "applicability": "候选用途：Odoo web client UI related addons。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      }
+    ]
+  },
+  {
+    "label": "机器人与研发工具",
+    "query": "topic:robotics archived:false",
+    "date": "2026-12-13",
+    "ranking": "Star数降序；公开、非归档仓库；Star不是质量分数",
+    "url": "https://github.com/search?q=topic%3Arobotics%20archived%3Afalse&type=repositories&s=stars&o=desc",
+    "totalCount": 31289,
+    "repos": [
+      {
+        "rank": 1,
+        "key": "Developer-Y/cs-video-courses",
+        "url": "https://github.com/Developer-Y/cs-video-courses",
+        "stars": 85168,
+        "description": "List of Computer Science courses with video lectures.",
+        "license": null,
+        "applicability": "候选用途：List of Computer Science courses with video lectures.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 2,
+        "key": "commaai/openpilot",
+        "url": "https://github.com/commaai/openpilot",
+        "stars": 64386,
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "license": "MIT",
+        "applicability": "候选用途：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 3,
+        "key": "NaiboWang/EasySpider",
+        "url": "https://github.com/NaiboWang/EasySpider",
+        "stars": 44839,
+        "description": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。",
+        "license": "AGPL-3.0",
+        "applicability": "候选用途：A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 4,
+        "key": "AtsushiSakai/PythonRobotics",
+        "url": "https://github.com/AtsushiSakai/PythonRobotics",
+        "stars": 31101,
+        "description": "Python sample codes and textbook for robotics algorithms.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Python sample codes and textbook for robotics algorithms.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 5,
+        "key": "harvard-edge/cs249r_book",
+        "url": "https://github.com/harvard-edge/cs249r_book",
+        "stars": 30457,
+        "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 6,
+        "key": "earthtojake/text-to-cad",
+        "url": "https://github.com/earthtojake/text-to-cad",
+        "stars": 28596,
+        "description": "Design physical products with AI",
+        "license": "MIT",
+        "applicability": "候选用途：Design physical products with AI。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 7,
+        "key": "huggingface/datasets",
+        "url": "https://github.com/huggingface/datasets",
+        "stars": 22236,
+        "description": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 8,
+        "key": "google-deepmind/mujoco",
+        "url": "https://github.com/google-deepmind/mujoco",
+        "stars": 18939,
+        "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：Multi-Joint dynamics with Contact. A general purpose physics simulator.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 9,
+        "key": "questdb/questdb",
+        "url": "https://github.com/questdb/questdb",
+        "stars": 17602,
+        "description": "QuestDB is a high performance, open-source, time-series database",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：QuestDB is a high performance, open-source, time-series database。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 10,
+        "key": "TianxingChen/Embodied-AI-Guide",
+        "url": "https://github.com/TianxingChen/Embodied-AI-Guide",
+        "stars": 17217,
+        "description": "[Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：[Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 11,
+        "key": "ArduPilot/ardupilot",
+        "url": "https://github.com/ArduPilot/ardupilot",
+        "stars": 16562,
+        "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
+        "license": "GPL-3.0",
+        "applicability": "候选用途：ArduPlane, ArduCopter, ArduRover, ArduSub source。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 12,
+        "key": "zauberzeug/nicegui",
+        "url": "https://github.com/zauberzeug/nicegui",
+        "stars": 16404,
+        "description": "Create web-based user interfaces with Python. The nice way.",
+        "license": "MIT",
+        "applicability": "候选用途：Create web-based user interfaces with Python. The nice way.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 13,
+        "key": "bulletphysics/bullet3",
+        "url": "https://github.com/bulletphysics/bullet3",
+        "stars": 14965,
+        "description": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 14,
+        "key": "DLR-RM/stable-baselines3",
+        "url": "https://github.com/DLR-RM/stable-baselines3",
+        "stars": 14122,
+        "description": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. ",
+        "license": "MIT",
+        "applicability": "候选用途：PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. 。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 15,
+        "key": "rwaldron/johnny-five",
+        "url": "https://github.com/rwaldron/johnny-five",
+        "stars": 13406,
+        "description": "JavaScript Robotics and IoT programming framework, developed at Bocoup.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：JavaScript Robotics and IoT programming framework, developed at Bocoup.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 16,
+        "key": "kornia/kornia",
+        "url": "https://github.com/kornia/kornia",
+        "stars": 12548,
+        "description": "🐍 Geometric Computer Vision Library for Spatial AI",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：🐍 Geometric Computer Vision Library for Spatial AI。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 17,
+        "key": "rerun-io/rerun",
+        "url": "https://github.com/rerun-io/rerun",
+        "stars": 11987,
+        "description": "The interface to robotics data.   Rerun SDK is an open-source toolkit for robotics data, from collection to training and deployment. It includes the Rerun Viewer and Rerun DB local to inspect and query your data.",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：The interface to robotics data.   Rerun SDK is an open-source toolkit for robotics data, from collection to training and deployment. It includes the Rerun Viewer and Rerun DB local to inspect and query your data.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 18,
+        "key": "NVlabs/Sana",
+        "url": "https://github.com/NVlabs/Sana",
+        "stars": 10026,
+        "description": "SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics ",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics 。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 19,
+        "key": "nasa-jpl/open-source-rover",
+        "url": "https://github.com/nasa-jpl/open-source-rover",
+        "stars": 9839,
+        "description": "A build-it-yourself, 6-wheel rover based on the rovers on Mars!",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：A build-it-yourself, 6-wheel rover based on the rovers on Mars!。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 20,
+        "key": "hybridgroup/gobot",
+        "url": "https://github.com/hybridgroup/gobot",
+        "stars": 9507,
+        "description": "Golang framework for robotics, drones, and the Internet of Things (IoT)",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Golang framework for robotics, drones, and the Internet of Things (IoT)。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,189 @@
+{
+  "query": "topic:design-system archived:false stars:>500",
+  "date": "2026-12-13",
+  "ranking": "stargazers_count descending; public non-archived repositories; popularity is not quality",
+  "url": "https://github.com/search?q=topic%3Adesign-system%20archived%3Afalse%20stars%3A%3E500&type=repositories&s=stars&o=desc",
+  "totalCount": 163,
+  "repos": [
+    {
+      "rank": 1,
+      "key": "donnemartin/system-design-primer",
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "stars": 380181,
+      "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "license": "NOASSERTION",
+      "applicability": "排除：后端系统架构学习，命中主题标签但不适合本任务视觉与交互。"
+    },
+    {
+      "rank": 2,
+      "key": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "stars": 139600,
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "license": "MIT",
+      "applicability": "设计分析索引，可作二级线索；需回到品牌原件核验。"
+    },
+    {
+      "rank": 3,
+      "key": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "stars": 128647,
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "license": "MIT",
+      "applicability": "设计工作流线索；不能代替真实页面和用户基线。"
+    },
+    {
+      "rank": 4,
+      "key": "mui/material-ui",
+      "url": "https://github.com/mui/material-ui",
+      "stars": 99482,
+      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "license": "MIT",
+      "applicability": "参考组件状态和无障碍，不采用Material视觉以保持Apple方向。"
+    },
+    {
+      "rank": 5,
+      "key": "saadeghi/daisyui",
+      "url": "https://github.com/saadeghi/daisyui",
+      "stars": 43188,
+      "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+      "license": "MIT",
+      "applicability": "比较可复用组件和主题约束，不直接采用整套样式。"
+    },
+    {
+      "rank": 6,
+      "key": "chakra-ui/chakra-ui",
+      "url": "https://github.com/chakra-ui/chakra-ui",
+      "stars": 40795,
+      "description": "Chakra UI is a component system for building SaaS products with speed ⚡️",
+      "license": "MIT",
+      "applicability": "参考一致组件状态与主题组织，不引入框架依赖。"
+    },
+    {
+      "rank": 7,
+      "key": "onlook-dev/onlook",
+      "url": "https://github.com/onlook-dev/onlook",
+      "stars": 28289,
+      "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
+      "license": "Apache-2.0",
+      "applicability": "可视编辑工具线索；本任务采用可维护静态源码。"
+    },
+    {
+      "rank": 8,
+      "key": "gztchan/awesome-design",
+      "url": "https://github.com/gztchan/awesome-design",
+      "stars": 17895,
+      "description": "🌟 Curated design resources from all over the world.",
+      "license": null,
+      "applicability": "全球设计资源候选索引；须查原始规范，不作为事实本身。"
+    },
+    {
+      "rank": 9,
+      "key": "stenciljs/core",
+      "url": "https://github.com/stenciljs/core",
+      "stars": 13168,
+      "description": "A toolchain for building scalable, enterprise-ready component systems on top of TypeScript and Web Component standards. Stencil components can be distributed natively to React, Angular, Vue, (+ more) and traditional web applications from a single, framework-agnostic codebase.",
+      "license": "NOASSERTION",
+      "applicability": "Web Components可分发机制参考；静态小站无须此工具链。"
+    },
+    {
+      "rank": 10,
+      "key": "primer/css",
+      "url": "https://github.com/primer/css",
+      "stars": 13069,
+      "description": "Primer is GitHub's design system. This is the CSS implementation",
+      "license": "MIT",
+      "applicability": "深读：KTLO模式，参考Primer无障碍原件；不引入旧CSS实现。"
+    },
+    {
+      "rank": 11,
+      "key": "markmead/hyperui",
+      "url": "https://github.com/markmead/hyperui",
+      "stars": 12294,
+      "description": "Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the latest features and styles 🚀",
+      "license": "MIT",
+      "applicability": "检查响应式组件的完整状态；不搬用页面模板。"
+    },
+    {
+      "rank": 12,
+      "key": "jdan/98.css",
+      "url": "https://github.com/jdan/98.css",
+      "stars": 11669,
+      "description": "A design system for building faithful recreations of old UIs",
+      "license": "MIT",
+      "applicability": "排除：复古Windows视觉与Apple风格要求不符。"
+    },
+    {
+      "rank": 13,
+      "key": "mui/base-ui",
+      "url": "https://github.com/mui/base-ui",
+      "stars": 11624,
+      "description": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
+      "license": "MIT",
+      "applicability": "深读：无样式可访问交互，用于焦点、键盘和状态验收。"
+    },
+    {
+      "rank": 14,
+      "key": "material-components/material-web",
+      "url": "https://github.com/material-components/material-web",
+      "stars": 11534,
+      "description": "Material Design Web Components",
+      "license": "Apache-2.0",
+      "applicability": "组件状态参考，Material视觉不用于本项目。"
+    },
+    {
+      "rank": 15,
+      "key": "DouyinFE/semi-design",
+      "url": "https://github.com/DouyinFE/semi-design",
+      "stars": 10694,
+      "description": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click",
+      "license": "NOASSERTION",
+      "applicability": "中文密集信息交互参考；仅借检索可用性，不混用视觉。"
+    },
+    {
+      "rank": 16,
+      "key": "akveo/react-native-ui-kitten",
+      "url": "https://github.com/akveo/react-native-ui-kitten",
+      "stars": 10670,
+      "description": "React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 / RN 0.81, Eva and Material themes with runtime light/dark switching, on-demand style compilation.",
+      "license": "MIT",
+      "applicability": "排除：主要是React Native移动应用，与静态网页技术不符。"
+    },
+    {
+      "rank": 17,
+      "key": "carbon-design-system/carbon",
+      "url": "https://github.com/carbon-design-system/carbon",
+      "stars": 9687,
+      "description": "A design system built by IBM",
+      "license": "Apache-2.0",
+      "applicability": "深读：搜索、筛选与信息架构；不照搬企业后台视觉。"
+    },
+    {
+      "rank": 18,
+      "key": "themesberg/flowbite",
+      "url": "https://github.com/themesberg/flowbite",
+      "stars": 9416,
+      "description": "Open-source UI component library and front-end development framework based on Tailwind CSS",
+      "license": "MIT",
+      "applicability": "表单、筛选和响应式状态检查参考；不直接复用模板。"
+    },
+    {
+      "rank": 19,
+      "key": "nuejs/nue",
+      "url": "https://github.com/nuejs/nue",
+      "stars": 8799,
+      "description": "Fastest way to build modern websites",
+      "license": "MIT",
+      "applicability": "轻量静态内容组织参考；不增加额外构建依赖。"
+    },
+    {
+      "rank": 20,
+      "key": "grommet/grommet",
+      "url": "https://github.com/grommet/grommet",
+      "stars": 8350,
+      "description": "a react-based framework that provides accessibility, modularity, responsiveness, and theming in a tidy package",
+      "license": "Apache-2.0",
+      "applicability": "无障碍和响应式组件参考；无需引入React运行时。"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "directions": 24,
+  "repos": 41,
+  "resources": 47,
+  "directionRepoLinks": 48,
+  "directionResourceLinks": 48,
+  "benchmarkGroups": 6,
+  "verifiedRepos": 41,
+  "verifiedResources": 47,
+  "failures": []
+}

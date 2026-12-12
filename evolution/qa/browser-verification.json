@@ -1,0 +1,141 @@
+{
+  "checkedAt": "2026-12-13",
+  "browser": "用户Google Chrome，先原生交互，后独立标签页控制",
+  "localURL": "http://127.0.0.1:8824/",
+  "checks": [
+    {
+      "check": "AI关键词搜索",
+      "status": "通过"
+    },
+    {
+      "check": "搜索与分组交集",
+      "status": "通过"
+    },
+    {
+      "check": "重置筛选",
+      "status": "通过"
+    },
+    {
+      "check": "无结果空态",
+      "status": "通过"
+    },
+    {
+      "check": "收藏方向",
+      "status": "通过"
+    },
+    {
+      "check": "仅显示收藏",
+      "status": "通过"
+    },
+    {
+      "check": "GitHub工具库",
+      "status": "通过"
+    },
+    {
+      "check": "跨页返回收藏",
+      "status": "通过"
+    },
+    {
+      "check": "对照上限3项",
+      "status": "通过"
+    },
+    {
+      "check": "三方向对照表",
+      "status": "通过"
+    },
+    {
+      "check": "刷新后读回对照",
+      "status": "通过"
+    },
+    {
+      "check": "24个方向详情",
+      "status": "通过"
+    },
+    {
+      "check": "中文搜索与起步方式筛选",
+      "status": "通过"
+    },
+    {
+      "check": "清空对照与空态",
+      "status": "通过"
+    },
+    {
+      "check": "全球参考库",
+      "status": "通过"
+    },
+    {
+      "check": "全球参考检索",
+      "status": "通过"
+    },
+    {
+      "check": "Esc清除搜索",
+      "status": "通过"
+    },
+    {
+      "check": "键盘焦点顺序",
+      "status": "通过"
+    },
+    {
+      "check": "6组前20榜单展开",
+      "status": "通过"
+    },
+    {
+      "check": "刷新后读回收藏",
+      "status": "通过"
+    },
+    {
+      "check": "取消收藏与空态",
+      "status": "通过"
+    },
+    {
+      "check": "1024与1440桌面边界",
+      "status": "通过"
+    },
+    {
+      "check": "V01手机导航裁切定点修复",
+      "status": "通过",
+      "evidence": "390与320宽度下四个短标签完整可见，完整aria-label保留"
+    }
+  ],
+  "allDetailRoutes": 24,
+  "mobile390": [
+    "explore",
+    "tools",
+    "references",
+    "compare",
+    "method",
+    "direction/O04",
+    "direction/O24"
+  ],
+  "mobile320": [
+    "explore",
+    "tools",
+    "references",
+    "compare"
+  ],
+  "mobileResult": "全部页面无文档横向溢出；对照表在自身容器中横向滚动",
+  "desktop": [
+    {
+      "width": 1024,
+      "heroLeft": 28,
+      "sectionLeft": 28,
+      "cardLeft": 28
+    },
+    {
+      "width": 1440,
+      "heroLeft": 121,
+      "sectionLeft": 121,
+      "cardLeft": 121
+    }
+  ],
+  "consoleErrors": [],
+  "exportDownload": {
+    "status": "未验证",
+    "reason": "浏览器下载审批未授予该本地站点下载权限；未尝试绕过",
+    "codeStatus": "导出序列化与按钮路径存在，实际文件下载不标通过"
+  },
+  "testChoices": "测试对照与收藏已通过界面清空，未作为用户选择保留",
+  "viewport": "测试后已恢复默认",
+  "readerStudy": "未进行真实目标读者试读",
+  "publicationPath": "https://wulinjun007.github.io/sidework-atlas/evolution/"
+}

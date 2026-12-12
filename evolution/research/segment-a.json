@@ -1,0 +1,992 @@
+{
+  "directions": [
+    {
+      "id": "O01",
+      "skills": [
+        "游戏 UX 或 HMI 的任务流与状态设计",
+        "作品集诊断与基于证据的反馈",
+        "访谈、教学与模拟面试",
+        "服务范围、修改轮次和交付管理",
+        "内容获客与客户沟通"
+      ],
+      "skillPath": [
+        "用可公开案例写一份问题、证据、修改建议齐全的诊断样例",
+        "陪一位目标客户完成材料修改并记录全部沟通和工时",
+        "将重复问题整理成评审量表、模板和有限周期产品"
+      ],
+      "growthReason": "已有行业经验可降低起步成本；服务能暴露重复问题，再形成评审标准、课程或团队产品。增长取决于客户效果、获客和复用，持续增加一对一工时会限制规模。",
+      "firstExperiment": "在游戏 UX 与 HMI 中只选证据更充分的一种，提供一次有固定范围的作品集诊断试单，交付问题清单、优先级与修改示例。",
+      "successSignal": "真实客户付款并完成修改；客户能复述建议、指出具体改善，完整工时与反馈轮数可记录。录用结果单独跟踪。",
+      "risk": "公开案例的展示权、建议质量、过度承诺与一对一时间占用；内推与录用不能作为可保证成果。",
+      "repoKeys": [
+        "microsoft/fluentui",
+        "storybookjs/storybook"
+      ],
+      "resourceKeys": [
+        "xbox-xag",
+        "google-driving"
+      ]
+    },
+    {
+      "id": "O02",
+      "skills": [
+        "用户研究与业务流程梳理",
+        "可用性和无障碍评审",
+        "原型、组件与设计系统",
+        "建立基线和设计验收指标",
+        "企业采购沟通与项目范围管理"
+      ],
+      "skillPath": [
+        "选择一种行业和一条关键流程，建立现状与问题证据",
+        "完成小范围原型和可验收的改进说明",
+        "复盘付费项目，将方法沉淀为行业评审包和维护服务"
+      ],
+      "growthReason": "明确问题的专业咨询可从单项目扩展为长期顾问和方法产品；高客单需要真实业务理解、决策人入口和可复查改善，不能由企业规模直接推断。",
+      "firstExperiment": "找一位允许观察真实流程的负责人，只诊断注册、付费、员工操作等一条流程，提交限范围报价与验收方式。",
+      "successSignal": "决策人认可问题并付费；改进前后有同口径的操作或业务证据，返工和协调工时可控制。",
+      "risk": "采购周期长、需求变更、驻场差旅、研发配合和回款；审计工具的结果需结合实际用户和流程判断。",
+      "repoKeys": [
+        "carbon-design-system/carbon",
+        "dequelabs/axe-core"
+      ],
+      "resourceKeys": [
+        "wcag22",
+        "govuk-service"
+      ]
+    },
+    {
+      "id": "O03",
+      "skills": [
+        "组件、状态与设计变量建模",
+        "Figma 与代码交付规范",
+        "兼容性、文档和接入体验",
+        "原创授权与产品包装",
+        "版本维护、售卖和使用者支持"
+      ],
+      "skillPath": [
+        "从一个真实重复问题选出最小模块",
+        "制作包含状态、用法和接入说明的原创资源",
+        "让外部使用者独立接入，依据支持记录再做授权版本"
+      ],
+      "growthReason": "同一成果可重复销售或团队授权，交付次数增长时不必同比增加制作工时；关键是减少客户接入成本并持续兼容，而不是堆叠素材数量。",
+      "firstExperiment": "制作一个游戏状态规范包或小型组件包，请一位目标设计师不经口头指导独立接入，并测试是否愿意付费。",
+      "successSignal": "有实际购买或团队授权意向；第二位客户能复用同一版本，安装和支持工时没有大幅增长。",
+      "risk": "公司资产和第三方素材权利、平台规则、兼容升级与低价同质化；可下载不等于能解决问题。",
+      "repoKeys": [
+        "style-dictionary/style-dictionary",
+        "storybookjs/storybook"
+      ],
+      "resourceKeys": [
+        "figma-plugin-docs",
+        "design-tokens-format"
+      ]
+    },
+    {
+      "id": "O04",
+      "skills": [
+        "客户任务拆解与流程建模",
+        "API、数据格式与系统集成",
+        "模型输出评估和人工复核设计",
+        "部署、权限、日志与故障恢复",
+        "成本核算、交接和持续维护"
+      ],
+      "skillPath": [
+        "为一个重复任务建立人工基线与可测试输入",
+        "只自动化其中一环，记录成功、失败和人工修正",
+        "在客户环境交接运行，形成配置模板和维护边界"
+      ],
+      "growthReason": "同一行业的重复流程有机会形成可复用实施方案和持续维护收入；能稳定运行、少返工并产生净省时，才有扩展基础。会使用工具本身不证明客户愿意付费。",
+      "firstExperiment": "找一位有重复文档、客服或设计任务的客户，用脱敏输入自动化一环，保留人工审核和失败回退。",
+      "successSignal": "客户实际使用并付款；与人工基线相比计入复核、维护和工具费用后仍有价值，故障能恢复。",
+      "risk": "隐私权限、错误输出、设备兼容、模型费用和售后；开源或可自托管不等于没有运行成本，也不自动允许所有商业用途。",
+      "repoKeys": [
+        "n8n-io/n8n",
+        "langgenius/dify"
+      ],
+      "resourceKeys": [
+        "n8n-docs",
+        "dify-docs"
+      ]
+    },
+    {
+      "id": "O05",
+      "skills": [
+        "问题发现与产品设计",
+        "前端交互与服务端基础",
+        "数据、身份权限和备份",
+        "测试、部署与故障恢复",
+        "持续使用分析、定价和客户支持"
+      ],
+      "skillPath": [
+        "访谈目标用户并确认一项反复发生的任务",
+        "做能独立完成该任务的最小工具",
+        "观察重复使用与付费，再决定产品化和订阅"
+      ],
+      "growthReason": "软件可向更多用户重复交付，适合从定制项目提取共同需求；增长受持续使用、获客与维护能力约束。上线数量和开源热度都不能替代产品价值。",
+      "firstExperiment": "将一个重复任务做成最小网站、插件或小程序，让一位目标用户从进入到完成任务独立操作。",
+      "successSignal": "用户在没有提醒时再次使用并愿意付款；记录留存、失败原因和每位客户的支持成本。",
+      "risk": "开发维护、安全更新、托管、数据丢失和获客；过早扩功能可能掩盖没有重复需求。",
+      "repoKeys": [
+        "vercel/next.js",
+        "supabase/supabase"
+      ],
+      "resourceKeys": [
+        "mdn-learn",
+        "webdev-learn"
+      ]
+    },
+    {
+      "id": "O06",
+      "skills": [
+        "来源检索、核验和引用",
+        "信息架构与知识整理",
+        "行业研究与比较判断",
+        "教学设计、练习和学习反馈",
+        "内容更新、答疑和授权管理"
+      ],
+      "skillPath": [
+        "围绕一个具体问题组织可追溯的材料",
+        "写一个读者能按步骤完成任务的示范单元",
+        "用真实使用反馈修订，再形成系列、工具或订阅"
+      ],
+      "growthReason": "结构化方法和教学内容可重复服务读者，并支持咨询升级；长期价值来自可完成任务、有更新和可靠来源，单纯汇总链接容易同质化。",
+      "firstExperiment": "做一个行业案例拆解或实操课单元，请目标读者按其完成一项真实任务，记录卡点并测试付费意愿。",
+      "successSignal": "读者能完成任务、愿意付费或续订；反馈能定位到具体单元，更新和答疑工时可承担。",
+      "risk": "信息失真、资料权利、更新负担与内容囤积；收藏和下载不等于学习效果，内部课程和机密不可直接售卖。",
+      "repoKeys": [
+        "outline/outline",
+        "microsoft/markitdown"
+      ],
+      "resourceKeys": [
+        "diataxis",
+        "unesco-oer"
+      ]
+    },
+    {
+      "id": "O07",
+      "skills": [
+        "受众洞察、选题和剧本",
+        "分镜、角色与风格一致性",
+        "生成、配音、剪辑和声音处理",
+        "发布、数据复盘和转化",
+        "素材权利、制作预算与客户验收"
+      ],
+      "skillPath": [
+        "选定一个受众和题材，完成可读剧本与分镜",
+        "做一条完整可发布短片并记录每环节工时",
+        "依据真实观众或付费客户反馈固化流程，再考虑连载"
+      ],
+      "growthReason": "制作服务可通过流程和资产复用改善效率；自营账号可积累角色和内容 IP，但分发、持续观看和商业转化波动较大。两种模式须分别核算。",
+      "firstExperiment": "代制作与自营账号只选一种，完成一条短片，检查权利、生成稳定性、总工时与客户验收或目标观众反馈。",
+      "successSignal": "代制作有付款和可控返工；自营有连续内容的真实观看与商业转化证据，播放量不直接计为收入。",
+      "risk": "剧本不足、人物一致性、版权、模型费用、平台规则和流量波动；工具能生成视频不证明账号能盈利。",
+      "repoKeys": [
+        "Comfy-Org/ComfyUI",
+        "mifi/lossless-cut"
+      ],
+      "resourceKeys": [
+        "youtube-monetization",
+        "blender-open-movies"
+      ]
+    },
+    {
+      "id": "O08",
+      "skills": [
+        "人物、目标、冲突与叙事结构",
+        "场景写作、对白与节奏",
+        "持续创作和修订",
+        "读者测试、编辑沟通与发行",
+        "作品权利和授权基础"
+      ],
+      "skillPath": [
+        "用短篇或开篇验证人物与冲突",
+        "按读者复述和阅读反馈修改正文",
+        "形成可持续更新计划，再探索付费阅读与授权"
+      ],
+      "growthReason": "原创人物、故事与系列作品可长期积累并拓展授权；写出完整作品、获得持续阅读和商业授权是不同阶段，兑现通常慢且分布不均。",
+      "firstExperiment": "完成一个短篇或一组开篇章节，请目标读者复述人物目标、主要冲突及是否想继续阅读。",
+      "successSignal": "读者自发继续阅读并给出具体反馈；商业结果单独看真实付费或明确合作意向。",
+      "risk": "长期投入、修改成本、平台变化和版权；扩大世界观资料库不能替代可读正文，AI 辅助不免除事实与权利核查。",
+      "repoKeys": [
+        "Zettlr/Zettlr",
+        "laurent22/joplin"
+      ],
+      "resourceKeys": [
+        "kdp-content",
+        "wipo-copyright"
+      ]
+    },
+    {
+      "id": "O09",
+      "skills": [
+        "核心玩法与反馈设计",
+        "编程、引擎与版本管理",
+        "美术、音频和交互整合",
+        "玩家测试与性能质量保证",
+        "发行、商店沟通和上线维护"
+      ],
+      "skillPath": [
+        "做极小的可玩机制原型",
+        "观察陌生目标玩家实际操作并迭代",
+        "验证复玩和购买意愿后规划可完成的发行范围"
+      ],
+      "growthReason": "同一作品可以服务更多玩家，独特机制与内容可形成长期资产；研发、发行、维护和获客门槛较高，销量增长不意味着后续成本为零。",
+      "firstExperiment": "完成一个十分钟以内的可玩片段，观察目标玩家是否理解目标、主动再玩并愿意留下后续联系。",
+      "successSignal": "有重复游玩、可描述的乐趣与具体购买意向；关键缺陷和制作范围可控。",
+      "risk": "范围膨胀、跨专业协作、研发周期和发行不确定性；朋友称赞与商店愿望单都不能直接当成已实现收入。",
+      "repoKeys": [
+        "godotengine/godot",
+        "inkle/ink"
+      ],
+      "resourceKeys": [
+        "steamworks-docs",
+        "itch-creators"
+      ]
+    },
+    {
+      "id": "O10",
+      "skills": [
+        "构图、色彩与个人视觉风格",
+        "肖像观察与系列创作",
+        "定制沟通与修改边界",
+        "印刷、材质、尺寸和色彩管理",
+        "作品展示、定价和交付"
+      ],
+      "skillPath": [
+        "完成三幅同主题且风格一致的作品",
+        "明确约稿或印刷产品的规格和修改范围",
+        "小规模试售并核算创作、制作和物流工时"
+      ],
+      "growthReason": "纯约稿受个人工时限制，系列原作、印刷和图像授权可增加复用；辨识度、客户需求与可靠生产交付要先成立。",
+      "firstExperiment": "完成三幅同主题抽象肖像，选择约稿或印刷试售一种，明确尺寸、文件、材质、价格与交期。",
+      "successSignal": "真实询价或付款，客户对风格与规格有明确认知；计入沟通、修改和交付后仍有合理回报。",
+      "risk": "欣赏不等于购买，色差、装裱物流、修改占用与授权不清可能侵蚀利润。",
+      "repoKeys": [
+        "KDE/krita",
+        "inkscape/inkscape"
+      ],
+      "resourceKeys": [
+        "krita-manual",
+        "inkscape-learn"
+      ]
+    },
+    {
+      "id": "O11",
+      "skills": [
+        "原创角色设计与 3D 建模",
+        "拓扑、材质与文件交付",
+        "可制造设计、尺寸和装配公差",
+        "打样、供应商与成本核算",
+        "包装、履约、售后和权利管理"
+      ],
+      "skillPath": [
+        "设计一个有清楚权利归属的角色或定制物",
+        "取得可生产样品与小批量报价并验证装配",
+        "以少量订单验证交付，再决定模型授权或商品系列"
+      ],
+      "growthReason": "模型可复用，角色能延展商品和授权；实体经营同时增加供应链、库存与售后负担，须区分数字文件与实物业务。",
+      "firstExperiment": "只选一款原创角色，完成生产样品、小批量报价和包装方案，展示给目标购买者测试订单。",
+      "successSignal": "订单覆盖制作、损耗、包装、物流和售后；第二单不必重做全套流程。",
+      "risk": "制造公差、打样失败、库存、物流和版权；可渲染模型不代表可生产或存在买方。",
+      "repoKeys": [
+        "blender/blender",
+        "FreeCAD/FreeCAD"
+      ],
+      "resourceKeys": [
+        "blender-manual",
+        "printables"
+      ]
+    },
+    {
+      "id": "O12",
+      "skills": [
+        "单品制作与流程标准化",
+        "采购、损耗和食品处理",
+        "保鲜、运输与现场履约",
+        "预订、排产和成本核算",
+        "客群、点位、时段和复购经营"
+      ],
+      "skillPath": [
+        "只选一个单品和时段，确认目标顾客与服务条件",
+        "用限定预订小试记录全部准备和销售工时",
+        "以复购、订单密度和可交接流程决定是否扩大"
+      ],
+      "growthReason": "复购、集中履约和标准流程可以提高订单密度；单人备餐和销售受体力与时段限制，扩摊位前需证明全成本后的回报。",
+      "firstExperiment": "先收集一个时段的明确需求和预订，再做限定数量单品；记录采购、备餐、交通、售卖、清洁与未售损耗。",
+      "successSignal": "计入全部现金成本和准备工时后有可接受回报，有真实回头购买且流程能由他人按说明复现。",
+      "risk": "食品处理、保鲜、天气、点位条件、损耗与履约压力；软件只辅助经营，不能替代实际制作能力和当地经营条件核实。",
+      "repoKeys": [
+        "frappe/erpnext",
+        "grocy/grocy"
+      ],
+      "resourceKeys": [
+        "who-five-keys",
+        "fao-ghp"
+      ]
+    }
+  ],
+  "repos": [
+    {
+      "key": "microsoft/fluentui",
+      "name": "Fluent UI",
+      "url": "https://github.com/microsoft/fluentui",
+      "description": "微软维护的 Web 界面工具、React 组件与 Web Components 集合。",
+      "usage": "O01：参考组件状态、键盘交互和文档结构，训练诊断与交付能力；不能替代游戏或车载专门规范。",
+      "license": "许可证未识别，采用前查原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 20472,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-12T13:51:50Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/microsoft/fluentui/blob/master/README.md",
+      "metadataDescription": "Fluent UI web represents a collection of utilities, React components, and web components for building web applications.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "storybookjs/storybook",
+      "name": "Storybook",
+      "url": "https://github.com/storybookjs/storybook",
+      "description": "独立展示、开发与测试 UI 组件的工具。",
+      "usage": "O01、O03：把建议和组件状态变成可观察示例，组织用法与异常文档。",
+      "license": "MIT",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 91936,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T19:58:56Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/storybookjs/storybook/blob/next/README.md",
+      "metadataDescription": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "carbon-design-system/carbon",
+      "name": "Carbon Design System",
+      "url": "https://github.com/carbon-design-system/carbon",
+      "description": "IBM Carbon 设计系统的开源实现。",
+      "usage": "O02：参考系统化组件、状态、文档和企业界面一致性交付。",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 9687,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T14:13:44Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/carbon-design-system/carbon/blob/main/README.md",
+      "metadataDescription": "A design system built by IBM",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "dequelabs/axe-core",
+      "name": "axe-core",
+      "url": "https://github.com/dequelabs/axe-core",
+      "description": "用于自动检查网页无障碍问题的规则引擎。",
+      "usage": "O02：辅助复现部分可访问性问题；自动检查不能覆盖全部用户体验或合规要求。",
+      "license": "MPL-2.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 8013,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-11T18:51:12Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/dequelabs/axe-core/blob/develop/README.md",
+      "metadataDescription": "Accessibility engine for automated Web UI testing",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "style-dictionary/style-dictionary",
+      "name": "Style Dictionary",
+      "url": "https://github.com/style-dictionary/style-dictionary",
+      "description": "将设计变量转换为多平台输出的工具。",
+      "usage": "O03：学习设计变量命名、转换和交付，减少手工维护差异。",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 4936,
+      "licenseVerified": true,
+      "updatedAt": "2026-11-03T21:21:01Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/style-dictionary/style-dictionary/blob/main/README.md",
+      "metadataDescription": "A build system for creating cross-platform styles.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "n8n-io/n8n",
+      "name": "n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "以节点组织集成与自动化流程的平台。",
+      "usage": "O04：练习数据流、第三方集成、失败处理与交接；商业使用范围需另核许可证。",
+      "license": "自定义许可；商业用途需核原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 213953,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-12T20:50:35Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/n8n-io/n8n/blob/master/README.md",
+      "metadataDescription": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "langgenius/dify",
+      "name": "Dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "面向大模型应用、工作流与知识检索的平台。",
+      "usage": "O04：练习知识库应用、流程编排和输出评估；运行成本与商业授权另核。",
+      "license": "自定义许可；商业用途需核原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 162912,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-12T17:27:00Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/langgenius/dify/blob/main/README.md",
+      "metadataDescription": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "vercel/next.js",
+      "name": "Next.js",
+      "url": "https://github.com/vercel/next.js",
+      "description": "用于构建 React 网站与应用的框架。",
+      "usage": "O05：制作可部署最小工具，学习路由、数据获取和服务端能力；不能证明需求成立。",
+      "license": "MIT",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 144007,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T20:36:05Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/vercel/next.js/blob/canary/readme.md",
+      "metadataDescription": "The React Framework",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "supabase/supabase",
+      "name": "Supabase",
+      "url": "https://github.com/supabase/supabase",
+      "description": "围绕数据库、身份和存储等后端能力的平台。",
+      "usage": "O05：学习数据结构、权限与后端接入；部署和维护成本需单独核算。",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 115921,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T19:28:08Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/supabase/supabase/blob/master/README.md",
+      "metadataDescription": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "outline/outline",
+      "name": "Outline",
+      "url": "https://github.com/outline/outline",
+      "description": "团队知识库与协作文档项目。",
+      "usage": "O06：参考知识结构、搜索和文档协作；部署及商业使用条件需核验。",
+      "license": "自定义许可；商业用途需核原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 41541,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-12T20:18:49Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/outline/outline/blob/main/README.md",
+      "metadataDescription": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "microsoft/markitdown",
+      "name": "MarkItDown",
+      "url": "https://github.com/microsoft/markitdown",
+      "description": "将多种文件转为 Markdown 的文档转换工具。",
+      "usage": "O06：辅助材料整理与可检索文本提取，输出仍需核对原文和来源。",
+      "license": "MIT",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 201214,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-03T04:59:30Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/microsoft/markitdown/blob/main/README.md",
+      "metadataDescription": "Python tool for converting files and office documents to Markdown.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "Comfy-Org/ComfyUI",
+      "name": "ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "description": "以节点组织图像等生成流程的界面与运行系统。",
+      "usage": "O07：构建可复用生成流程并记录参数；模型、硬件和内容权利另行核验。",
+      "license": "GPL-3.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 151049,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T14:47:33Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/Comfy-Org/ComfyUI/blob/master/README.md",
+      "metadataDescription": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "mifi/lossless-cut",
+      "name": "LosslessCut",
+      "url": "https://github.com/mifi/lossless-cut",
+      "description": "面向视频与音频快速裁切的桌面工具。",
+      "usage": "O07：处理素材裁切和片段整理；完整叙事剪辑、配音与发布仍需额外流程。",
+      "license": "GPL-2.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 46997,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-09T15:07:02Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/mifi/lossless-cut/blob/master/README.md",
+      "metadataDescription": "The swiss army knife of lossless video/audio editing",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "Zettlr/Zettlr",
+      "name": "Zettlr",
+      "url": "https://github.com/Zettlr/Zettlr",
+      "description": "Markdown 写作与资料组织工具。",
+      "usage": "O08：组织章节、引用与修订；创作质量需通过读者反馈验证。",
+      "license": "GPL-3.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 14023,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T18:45:54Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/Zettlr/Zettlr/blob/develop/README.md",
+      "metadataDescription": "Your One-Stop Publication Workbench",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "laurent22/joplin",
+      "name": "Joplin",
+      "url": "https://github.com/laurent22/joplin",
+      "description": "支持 Markdown 的笔记与资料整理应用。",
+      "usage": "O08：管理人物资料、素材和修订笔记，避免资料积累替代正文产出。",
+      "license": "许可证未识别，采用前查原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 57580,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-12T20:00:38Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/laurent22/joplin/blob/dev/README.md",
+      "metadataDescription": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "godotengine/godot",
+      "name": "Godot",
+      "url": "https://github.com/godotengine/godot",
+      "description": "用于制作二维与三维互动作品的游戏引擎。",
+      "usage": "O09：制作可玩核心机制、测试交互和部署原型。",
+      "license": "MIT",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 122010,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-11T16:42:32Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/godotengine/godot/blob/master/README.md",
+      "metadataDescription": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "inkle/ink",
+      "name": "ink",
+      "url": "https://github.com/inkle/ink",
+      "description": "面向互动叙事的脚本语言与运行工具。",
+      "usage": "O09：练习分支叙事、状态与故事测试；发行和商业结果另验证。",
+      "license": "MIT",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 5134,
+      "licenseVerified": true,
+      "updatedAt": "2026-11-16T16:21:09Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/inkle/ink/blob/master/README.md",
+      "metadataDescription": "inkle's open source scripting language for writing interactive narrative.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "KDE/krita",
+      "name": "Krita",
+      "url": "https://github.com/KDE/krita",
+      "description": "用于数字绘画的开源应用。",
+      "usage": "O10：练习笔刷、色彩和系列作品制作；个人风格与客户需求仍由作品验证。",
+      "license": "GPL-3.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 10945,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T02:07:07Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/KDE/krita/blob/master/README.md",
+      "metadataDescription": "Krita is a free and open source cross-platform application that offers an end-to-end solution for creating digital art files from scratch built on the KDE and Qt frameworks.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "inkscape/inkscape",
+      "name": "Inkscape",
+      "url": "https://github.com/inkscape/inkscape",
+      "description": "Inkscape 矢量绘图项目的 GitHub 入口；主代码库位于 GitLab。",
+      "usage": "学习可缩放图稿、排版和印刷交付；当前代码与开发信息应前往官方 GitLab 主仓库查看。",
+      "license": "许可证未识别，采用前查原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 4195,
+      "licenseVerified": false,
+      "updatedAt": "2022-03-03T20:52:00Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/inkscape/inkscape/blob/master/README.md",
+      "metadataDescription": "Project Website: https://inkscape.org - Code Repository: https://gitlab.com/inkscape/inkscape - Draw freely. 🖌",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "blender/blender",
+      "name": "Blender",
+      "url": "https://github.com/blender/blender",
+      "description": "Blender 的官方 GitHub 镜像；工具覆盖建模、材质、动画与渲染。",
+      "usage": "O11：制作原创角色、模型和样品展示；可制造性需要实物打样另验。",
+      "license": "许可证未识别，采用前查原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 23407,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-12T10:00:50Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/blender/blender/blob/main/.github/README.md",
+      "metadataDescription": "Official mirror of Blender",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "FreeCAD/FreeCAD",
+      "name": "FreeCAD",
+      "url": "https://github.com/FreeCAD/FreeCAD",
+      "description": "参数化三维建模与工程设计工具。",
+      "usage": "O11：练习尺寸、装配和可制造结构，辅助定制物的工程交付。",
+      "license": "LGPL-2.1",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 36491,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T17:42:35Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/FreeCAD/FreeCAD/blob/main/README.md",
+      "metadataDescription": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "frappe/erpnext",
+      "name": "ERPNext",
+      "url": "https://github.com/frappe/erpnext",
+      "description": "覆盖采购、库存、销售等经营流程的企业资源管理系统。",
+      "usage": "O12：参考采购、库存、订单与成本核算模型；初次小试可先用简单表格。",
+      "license": "GPL-3.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 42113,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T17:09:16Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/frappe/erpnext/blob/develop/README.md",
+      "metadataDescription": "Free and Open Source Enterprise Resource Planning (ERP)",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "grocy/grocy",
+      "name": "Grocy",
+      "url": "https://github.com/grocy/grocy",
+      "description": "面向食品与家庭物资库存管理的应用。",
+      "usage": "O12：学习食材库存、保质期和采购记录；不是商用食品安全或经营合规系统。",
+      "license": "MIT",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 9749,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T17:07:47Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/grocy/grocy/blob/master/README.md",
+      "metadataDescription": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    }
+  ],
+  "resources": [
+    {
+      "id": "xbox-xag",
+      "title": "Xbox Accessibility Guidelines（公开存档）",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/guidelines",
+      "publisher": "Microsoft",
+      "kind": "规范",
+      "summary": "游戏导航、焦点、输入和信息可达性的官方最佳实践存档；页面提示文档已迁移，最新版本需到Xbox新文档核对。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "本轮已通过Web读取官方正文；旧地址404已修复。"
+    },
+    {
+      "id": "google-driving",
+      "title": "Design for Driving",
+      "url": "https://developers.google.com/cars/design",
+      "publisher": "Google",
+      "kind": "规范",
+      "summary": "车载场景的注意力约束、布局与交互设计参考，适用范围应与具体平台核对。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Design for Driving  |  Google for Developers"
+    },
+    {
+      "id": "wcag22",
+      "title": "Web Content Accessibility Guidelines 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "publisher": "W3C",
+      "kind": "规范",
+      "summary": "网页无障碍的可检查成功标准，可转成评审清单；具体合规适用性另行确认。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Web Content Accessibility Guidelines (WCAG) 2.2"
+    },
+    {
+      "id": "govuk-service",
+      "title": "Service Standard",
+      "url": "https://www.gov.uk/service-manual/service-standard",
+      "publisher": "GOV.UK",
+      "kind": "规范",
+      "summary": "围绕用户需要、可用性、跨渠道与持续改进组织公共服务的方法参考。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Service Standard - Service Manual - GOV.UK"
+    },
+    {
+      "id": "figma-plugin-docs",
+      "title": "Figma Plugin API Documentation",
+      "url": "https://developers.figma.com/docs/plugins/",
+      "publisher": "Figma",
+      "kind": "规范",
+      "summary": "理解插件能力、文档结构和开发约束，辅助将设计资源接入实际工作流。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Introduction | Developer Docs"
+    },
+    {
+      "id": "design-tokens-format",
+      "title": "Design Tokens Format Module",
+      "url": "https://www.designtokens.org/tr/drafts/format/",
+      "publisher": "Design Tokens Community Group",
+      "kind": "规范",
+      "summary": "设计变量的数据类型、引用与交换格式参考；本次页面为2025.10格式规范，采用时核对具体版本与工具支持。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Design Tokens Format Module 2025.10"
+    },
+    {
+      "id": "n8n-docs",
+      "title": "n8n Documentation",
+      "url": "https://docs.n8n.io/",
+      "publisher": "n8n",
+      "kind": "规范",
+      "summary": "工作流、节点、部署与错误处理的官方说明，用于形成可交接的自动化实施。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；n8n Docs"
+    },
+    {
+      "id": "dify-docs",
+      "title": "Dify Documentation",
+      "url": "https://docs.dify.ai/",
+      "publisher": "Dify",
+      "kind": "规范",
+      "summary": "大模型应用、知识库与工作流官方文档；模型费用、权限与授权需单独核对。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Dify Documentation - Dify Docs"
+    },
+    {
+      "id": "mdn-learn",
+      "title": "Learn Web Development",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+      "publisher": "MDN Web Docs",
+      "kind": "规范",
+      "summary": "HTML、CSS、JavaScript 与网页可访问性基础学习路径，支持独立维护软件工具。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Learn web development | MDN"
+    },
+    {
+      "id": "webdev-learn",
+      "title": "web.dev Learn",
+      "url": "https://web.dev/learn",
+      "publisher": "Google",
+      "kind": "规范",
+      "summary": "面向网页性能、响应式、无障碍等主题的实操课程参考。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Learn web development  |  web.dev"
+    },
+    {
+      "id": "diataxis",
+      "title": "Diátaxis Documentation Framework",
+      "url": "https://diataxis.fr/",
+      "publisher": "Diátaxis",
+      "kind": "规范",
+      "summary": "区分教程、操作指南、参考和解释，帮助知识产品支持读者完成明确任务。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Diátaxis"
+    },
+    {
+      "id": "unesco-oer",
+      "title": "Open Educational Resources",
+      "url": "https://www.unesco.org/en/open-educational-resources",
+      "publisher": "UNESCO",
+      "kind": "规范",
+      "summary": "开放教育资源及许可的原始机构入口，用于理解教育材料的使用与再利用边界。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Open Educational Resources | UNESCO"
+    },
+    {
+      "id": "youtube-monetization",
+      "title": "YouTube Channel Monetization Policies",
+      "url": "https://support.google.com/youtube/answer/1311392",
+      "publisher": "YouTube",
+      "kind": "规范",
+      "summary": "频道商业化政策入口，帮助区分可发布、可推荐与可商业化；政策会变动。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；YouTube channel monetization policies - YouTube Help"
+    },
+    {
+      "id": "blender-open-movies",
+      "title": "Blender Studio Films",
+      "url": "https://studio.blender.org/films/",
+      "publisher": "Blender Studio",
+      "kind": "案例",
+      "summary": "可查看真实动画作品及部分制作资料，参考叙事、制作分工和资产组织。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Films - Blender Studio"
+    },
+    {
+      "id": "kdp-content",
+      "title": "Kindle Direct Publishing Content Guidelines",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200672390",
+      "publisher": "Amazon KDP",
+      "kind": "规范",
+      "summary": "自出版内容与发布条件的官方入口；不能据此推断作品会获流量或收入。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Content Guidelines"
+    },
+    {
+      "id": "wipo-copyright",
+      "title": "Copyright",
+      "url": "https://www.wipo.int/en/web/copyright",
+      "publisher": "WIPO",
+      "kind": "规范",
+      "summary": "版权概念与相关资源的机构入口，用于查找原始说明，具体作品授权另行确认。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Copyright"
+    },
+    {
+      "id": "steamworks-docs",
+      "title": "Steamworks Documentation",
+      "url": "https://partner.steamgames.com/doc/home",
+      "publisher": "Valve",
+      "kind": "平台",
+      "summary": "游戏商店接入、发行功能与开发流程的官方说明，发行费用及当前条件以平台为准。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Documentation Home Page (Steamworks Documentation)"
+    },
+    {
+      "id": "itch-creators",
+      "title": "itch.io · Your first project page",
+      "url": "https://itch.io/docs/creators/getting-started",
+      "publisher": "itch.io",
+      "kind": "平台",
+      "summary": "独立作品发布、项目页面、文件、演示与售卖设置的官方说明，适合学习极小作品的展示与发行。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "本轮已通过Web读取官方正文；旧目录入口404已修复。"
+    },
+    {
+      "id": "krita-manual",
+      "title": "Krita Manual",
+      "url": "https://docs.krita.org/en/",
+      "publisher": "Krita Foundation",
+      "kind": "规范",
+      "summary": "数字绘画、笔刷、色彩和导出操作的官方手册，工具知识需转化为真实作品。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Welcome to the Krita 5.3 Manual! — Krita Manual 5.3.0 documentation"
+    },
+    {
+      "id": "inkscape-learn",
+      "title": "Learn Inkscape",
+      "url": "https://inkscape.org/learn/",
+      "publisher": "Inkscape",
+      "kind": "规范",
+      "summary": "矢量图形与排版学习入口，用于可缩放图稿和印刷交付基础。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Learn | Inkscape"
+    },
+    {
+      "id": "blender-manual",
+      "title": "Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/",
+      "publisher": "Blender Foundation",
+      "kind": "规范",
+      "summary": "建模、材质、动画与导出的官方手册；实物制造还需尺寸、公差和打样验证。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Blender 5.3 Manual"
+    },
+    {
+      "id": "printables",
+      "title": "Printables · 三维打印模型社区",
+      "url": "https://www.printables.com/",
+      "publisher": "Prusa Research",
+      "kind": "平台",
+      "summary": "观察三维打印模型的展示、规格和用户反馈；各模型许可与商业权利需逐项核对。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "命令行直访403；本轮Web读取了官方页面正文。"
+    },
+    {
+      "id": "who-five-keys",
+      "title": "Five Keys to Safer Food Manual",
+      "url": "https://www.who.int/publications/i/item/9789241594639",
+      "publisher": "World Health Organization",
+      "kind": "规范",
+      "summary": "食品处理基础教育资料的机构原件入口；不能替代当地经营许可和具体操作要求。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Five keys to safer food manual"
+    },
+    {
+      "id": "fao-ghp",
+      "title": "Good Hygiene Practices and HACCP Toolbox",
+      "url": "https://www.fao.org/good-hygiene-practices-haccp-toolbox/en",
+      "publisher": "FAO",
+      "kind": "规范",
+      "summary": "食品卫生与过程控制学习入口，帮助识别采购、处理和履约中的控制环节。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Home | GHP and HACCP Toolbox | FAO"
+    }
+  ],
+  "researchStatus": {
+    "checkedAt": "2026-12-13",
+    "state": "当日来源核验完成；不代表项目已安装或经营效果已验证",
+    "method": "主进程GitHub元数据及README、官方页面；受限入口补用Web原文通道"
+  }
+}

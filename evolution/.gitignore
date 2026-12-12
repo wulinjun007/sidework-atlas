@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+qa/screenshots/
+qa/browser-debug-*.json
+research/benchmark-readmes.json
+research/*raw*.json
+__pycache__/
+*.zip
+*.log
+research/link-audit.json
+research/build_segment_b.py

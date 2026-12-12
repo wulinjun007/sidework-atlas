@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-12-12T21:11:19.281Z",
+  "dataMode": "actual atlas.json",
+  "dataInventory": {
+    "directions": 24,
+    "repos": 41,
+    "referenceRecords": 47,
+    "uniqueReferenceURLs": 47,
+    "benchmarkGroups": 6
+  },
+  "checks": [
+    {
+      "name": "Actual data: all 24 direction fields and capability paths are complete",
+      "status": "passed"
+    },
+    {
+      "name": "Actual data: every repository and reference association resolves exactly",
+      "status": "passed"
+    },
+    {
+      "name": "Actual data: six benchmark groups each retain 20 entries and query metadata",
+      "status": "passed"
+    },
+    {
+      "name": "Actual data: data.js matches atlas.json and excludes specific private source fields",
+      "status": "passed"
+    },
+    {
+      "name": "Initial catalogue renders 24 directions",
+      "status": "passed"
+    },
+    {
+      "name": "Query, group and fit intersect; no-result state and reset work",
+      "status": "passed"
+    },
+    {
+      "name": "All 24 detail routes and invalid direction render without exception",
+      "status": "passed"
+    },
+    {
+      "name": "Compare limits to 3, removes entries, persists and reloads",
+      "status": "passed"
+    },
+    {
+      "name": "Save toggles, persists, reloads, and saved-only list works",
+      "status": "passed"
+    },
+    {
+      "name": "Malformed saved state and invalid IDs do not crash",
+      "status": "passed"
+    },
+    {
+      "name": "R01: blocked storage shows temporary-state message, without false persistence success",
+      "status": "passed"
+    },
+    {
+      "name": "R02: global references has footer access and is not hidden by the narrow-screen selector",
+      "status": "passed"
+    },
+    {
+      "name": "R03: library counts exclude saved marker; saved navigation from a library opens saved-only catalogue",
+      "status": "passed"
+    },
+    {
+      "name": "R04: section rules preserve container inline gutters",
+      "status": "passed"
+    },
+    {
+      "name": "R05: missing research data has a direct GitHub recovery link",
+      "status": "passed"
+    }
+  ],
+  "resolvedFindings": [
+    {
+      "finding": "R01",
+      "status": "passed",
+      "evidence": "收藏仅在本次页面保留，请导出保存。",
+      "actualStorageEntries": 0
+    },
+    {
+      "finding": "R02",
+      "status": "passed",
+      "evidence": "Footer route exists; CSS no longer hides references navigation",
+      "browserLayoutTested": false
+    },
+    {
+      "finding": "R03",
+      "status": "passed",
+      "evidence": "41 / 41 个项目",
+      "renderedRepos": 41,
+      "catalogueAfterClickSavedFromLibrary": 1
+    },
+    {
+      "finding": "R04",
+      "status": "passed",
+      "evidence": "Section rules only set top padding; container inline padding is preserved",
+      "browserLayoutTested": false
+    },
+    {
+      "finding": "R05",
+      "status": "passed",
+      "evidence": "Data error state links directly to the public GitHub repository"
+    }
+  ],
+  "pendingEditorial": [],
+  "browserTested": false
+}

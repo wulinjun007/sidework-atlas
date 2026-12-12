@@ -1,0 +1,954 @@
+{
+  "directions": [
+    {
+      "id": "O13",
+      "name": "同城便民、宠物照看与家政",
+      "skills": [
+        "需求沟通与服务范围界定",
+        "宠物或家政实际操作",
+        "预约排期与路线规划",
+        "入户授权与交付留证",
+        "异常沟通与复购运营"
+      ],
+      "skillPath": [
+        "选择有限服务半径内的一种服务，向实际从业者学习标准动作。",
+        "建立服务清单、入户授权、异常联系和工时成本表。",
+        "完成小范围授权试单，复盘全程耗时与客户是否再次购买。"
+      ],
+      "growthReason": "成长来自路线密度、可靠履约、熟客复购与可培训的服务流程；预约软件只帮助组织这些动作，不能自行形成信任。",
+      "firstExperiment": "选择一种自己已能安全交付的服务，在有限半径内完成一单，记录往返、准备、服务、沟通和耗材。",
+      "successSignal": "客户确认清单完成，扣除全部工时与直接成本后结果可接受，并愿意再次预约或主动转介绍。",
+      "risk": "工具仅支持预约、客户记录与运营，不代表具备宠物照护、清洗或上门操作能力；入户授权、财物责任、宠物异常及当地要求需另行落实。非医疗陪诊不提供诊疗。",
+      "repoKeys": [
+        "calcom/cal.diy",
+        "frappe/erpnext"
+      ],
+      "resourceKeys": [
+        "b-rover",
+        "b-petsit"
+      ]
+    },
+    {
+      "id": "O14",
+      "name": "按摩、助浴与健康服务",
+      "skills": [
+        "相应专业训练与能力评估",
+        "服务对象适配和禁忌识别",
+        "老人沟通与尊严保护",
+        "设备与场地安全操作",
+        "专业协作与服务记录"
+      ],
+      "skillPath": [
+        "向正规从业机构了解培训、适用范围、当地要求和责任边界。",
+        "在专业人员指导下学习评估、设备、异常升级和记录流程。",
+        "能力与条件经核实后，参与边界明确的合作交付并接受复核。"
+      ],
+      "growthReason": "可靠的专业能力、长期家庭信任与服务组织可以积累价值；规模化需要培训和质量监督，无法靠自动预约替代。",
+      "firstExperiment": "访谈一位服务对象和一位实际从业者，列出能力、设备、专业合作和责任的缺口清单，先不接超出能力的服务。",
+      "successSignal": "专业合作方认可可承担范围，服务对象需求明确，训练与安全条件得到核实后，才进入试单。",
+      "risk": "预约和业务管理工具只用于组织与记录，不能证明按摩、助浴、营养或运动服务的资质与疗效；不以软件或国际指南替代当地要求及专业人员判断。",
+      "repoKeys": [
+        "calcom/cal.diy",
+        "frappe/erpnext"
+      ],
+      "resourceKeys": [
+        "b-who-icope",
+        "b-cdc-steadi"
+      ]
+    },
+    {
+      "id": "O15",
+      "name": "社交活动、倾听与关系教育",
+      "skills": [
+        "目标人群访谈与主题设计",
+        "活动主持和参与者协调",
+        "非临床倾听与边界沟通",
+        "内容研发与专业评审",
+        "报名退款和反馈运营"
+      ],
+      "skillPath": [
+        "选定一个具体人群与主题，明确活动、教育及非临床倾听的区别。",
+        "设计一场有限规模活动，准备规则、隐私、取消和突发处理。",
+        "记录参与、复购、推荐及主持工时，再决定是否系列化。"
+      ],
+      "growthReason": "成长可能来自稳定主题、参与者信任和社群复购；课程需要真实教学能力，倾听服务还受到情绪劳动和专业边界限制。",
+      "firstExperiment": "组织一次小规模兴趣活动，或由专业合作方评审一份关系沟通示范材料，收集目标用户的真实反馈。",
+      "successSignal": "参与者自愿参加并认可具体价值，愿意为下一次活动或完整材料付款；投诉和退款原因能够清楚解释。",
+      "risk": "报名工具不证明组织者具备心理咨询或治疗资格。非临床倾听不诊断、不承诺治疗，不制造依赖；关系教育需专业审核，线下活动需核实场地及参与者安全。",
+      "repoKeys": [
+        "pretix/pretix",
+        "calcom/cal.diy"
+      ],
+      "resourceKeys": [
+        "b-eventbrite-guidelines",
+        "b-who-pfa"
+      ]
+    },
+    {
+      "id": "O16",
+      "name": "二手、翻新与设备服务",
+      "skills": [
+        "品类鉴别与故障检测",
+        "来源核对和状态披露",
+        "维修翻新与数据保护",
+        "库存周转和成本核算",
+        "售后沟通与退货处理"
+      ],
+      "skillPath": [
+        "选择熟悉的小品类，建立来源、检测、缺陷和售后清单。",
+        "仅以小额自有物品或授权设备验证一次完整交易或限定维修。",
+        "记录采购、运输、耗材、工时、退货及资金占用，再调整报价。"
+      ],
+      "growthReason": "稳定货源、可信检测与售后口碑可以构成专业优势；周转效率和低返修率比纸面差价更重要。",
+      "firstExperiment": "从一件自己熟悉的物品开始，先做状态检测与清晰缺陷说明，再完成交易并留存成本记录。",
+      "successSignal": "买方确认状态与描述一致，扣除运输、工时、翻新和退货成本后仍有可接受结果。",
+      "risk": "资产管理工具只帮助设备台账，不能代替验机与维修能力；不得绕过设备锁或未经授权访问数据。数据删除标准需核对设备类型与当前版本。",
+      "repoKeys": [
+        "grokability/snipe-it",
+        "Part-DB/Part-DB-server"
+      ],
+      "resourceKeys": [
+        "b-ifixit",
+        "b-nist-media"
+      ]
+    },
+    {
+      "id": "O17",
+      "name": "选品、电商、带货与联盟推荐",
+      "skills": [
+        "细分人群与购买场景研究",
+        "供应商与产品质量核验",
+        "真实体验和选品内容制作",
+        "渠道运营与成交归因",
+        "售后退款和完整利润核算"
+      ],
+      "skillPath": [
+        "选一个熟悉品类，核对目标人群、供应来源和真实使用体验。",
+        "用一个渠道发布有依据的选品内容，写清推荐关系和适用边界。",
+        "追踪成交、结算、退款和复购，核算含获客与售后的结果。"
+      ],
+      "growthReason": "成长依赖可持续获客、可信选品、供应链与复购；技术可以复用店铺流程，但上架和流量本身不是购买证据。",
+      "firstExperiment": "只选一类熟悉商品，制作一份说明优缺点的清单，核验一次真实购买、佣金结算或售后流程。",
+      "successSignal": "佣金实际到账，或扣除样品、投放、物流、退款和工时后有利润，并有可追踪的复购或推荐。",
+      "risk": "开源电商工具只支持商品、订单与交易流程，不提供流量或保证销量；平台及联盟条款、广告披露和商品经营要求需按实际市场核对。",
+      "repoKeys": [
+        "medusajs/medusa",
+        "woocommerce/woocommerce"
+      ],
+      "resourceKeys": [
+        "b-shopify-dropshipping",
+        "b-ftc-endorsements"
+      ]
+    },
+    {
+      "id": "O18",
+      "name": "房产运营与装修协调",
+      "skills": [
+        "业主需求和授权核对",
+        "空间方案与工程沟通",
+        "报价拆解和供应商比较",
+        "项目排期与质量验收",
+        "合同账目和变更管理"
+      ],
+      "skillPath": [
+        "取得业主明确授权，学习本地租赁或装修项目流程与责任划分。",
+        "先做限定范围的需求、报价或计划对照，由合适专业方复核。",
+        "建立验收与变更记录，在交付可控时再扩大合作范围。"
+      ],
+      "growthReason": "更高客单来自协调复杂度、可靠合作网络与可验收结果，同时带来工期、合同和资金责任；需资源支撑。",
+      "firstExperiment": "为一个已授权项目制作需求清单与两份报价的可比对照，不先承担整包施工或垫资。",
+      "successSignal": "业主能根据清单做决定，供应商范围与验收可核对，账目透明，交付与授权一致。",
+      "risk": "建模和业务工具只支持方案、协作或运营，不代表建筑、施工、物业或经纪资格；国际平台规则不替代当地要求，也不证明房产会升值。",
+      "repoKeys": [
+        "FreeCAD/FreeCAD",
+        "IfcOpenShell/IfcOpenShell"
+      ],
+      "resourceKeys": [
+        "b-buildingsmart-ifc",
+        "b-airbnb-help"
+      ]
+    },
+    {
+      "id": "O19",
+      "name": "农业资源、农机与无人机",
+      "skills": [
+        "本地区域需求与农时调查",
+        "设备能力和作业边界识别",
+        "合作方核验与供需撮合",
+        "路线排期和单次作业核算",
+        "现场安全与交付记录"
+      ],
+      "skillPath": [
+        "访谈一位真实需求方和一位设备或作业提供者，确认撮合还是亲自作业。",
+        "核对作业条件、责任、专业人员和当地设备或飞行要求。",
+        "先完成一单有授权、有记录、可结算的有限合作，再扩张区域。"
+      ],
+      "growthReason": "区域供需网络、可靠设备与现场履约可能形成长期关系；季节、距离、维护和专业操作决定实际空间。",
+      "firstExperiment": "记录一个真实作业需求，核算双方距离、排期、设备、维护、责任与结算方式，先不购买重设备。",
+      "successSignal": "作业按约完成，客户验收，佣金或服务费能够结算，下一次合作仍需要撮合或运营服务。",
+      "risk": "农业记录和无人机开源软件只支持数据、计划、仿真或控制研发，不代表农业知识、飞行资格及作业条件；不得把海外航空规范套用为中国许可。",
+      "repoKeys": [
+        "farmOS/farmOS",
+        "ArduPilot/ardupilot"
+      ],
+      "resourceKeys": [
+        "b-fao-eagriculture",
+        "b-faa-commercial-uas"
+      ]
+    },
+    {
+      "id": "O20",
+      "name": "数字资料与数字遗产整理",
+      "skills": [
+        "资料盘点与信息架构",
+        "文件解析和来源映射",
+        "权限授权与隐私保护",
+        "备份恢复和完整性校验",
+        "交接文档与用户培训"
+      ],
+      "skillPath": [
+        "用获得明确授权的非敏感资料建立范围、保留策略和分类原则。",
+        "建立可检索目录、来源映射与备份，保留原件并测试恢复。",
+        "让资料所有者独立查找与接管，记录难点并形成可复用整理流程。"
+      ],
+      "growthReason": "可复用流程和本地工具能够提高整理效率；真正的长期价值是可找回、可核对、可恢复和可信交接。",
+      "firstExperiment": "对一小批授权的非敏感文件做目录与来源映射，选几份进行恢复，并让用户自己找到指定文件。",
+      "successSignal": "用户能独立检索、核对原件和接管备份；恢复测试通过，遗漏、重复及权限问题有记录。",
+      "risk": "归档工具不自动拥有访问或继承账号的权限。数字遗产交接取决于平台规则、资料所有者授权及当地法律；不要把密码、证件或私人文件上传公共研究网站。",
+      "repoKeys": [
+        "paperless-ngx/paperless-ngx",
+        "restic/restic"
+      ],
+      "resourceKeys": [
+        "b-ndsa-levels",
+        "b-apple-legacy"
+      ]
+    },
+    {
+      "id": "O21",
+      "name": "宠物善后与相关服务",
+      "skills": [
+        "同理沟通与服务范围说明",
+        "本地专业机构核验",
+        "透明报价和订单协调",
+        "运输交接与服务留证",
+        "纪念内容制作和隐私保护"
+      ],
+      "skillPath": [
+        "访问正规从业机构，了解设施、流程、当地要求和可协作环节。",
+        "定义自己只承担协调、纪念制作或其他明确范围，建立交接清单。",
+        "在专业合作方支持下完成有限服务并复核透明度与客户体验。"
+      ],
+      "growthReason": "信任、专业履约和本地合作网络可能积累口碑；设施及现场责任较重，不能由行业热度推定个人利润。",
+      "firstExperiment": "先访谈一位真实从业者，整理流程、报价与合作边界，再向目标家庭验证是否有未被满足的协调或纪念需求。",
+      "successSignal": "合作方能明确承担专业环节，报价和交接可追踪，客户理解并认可自己实际购买的服务。",
+      "risk": "预约、资料或图片工具仅支持运营与纪念内容，不代表动物遗体处理、运输或其他专业经营资格；相关设施和当地要求须由实际服务方核实。",
+      "repoKeys": [
+        "calcom/cal.diy",
+        "photoprism/photoprism"
+      ],
+      "resourceKeys": [
+        "b-iaopc",
+        "b-iaahpc"
+      ]
+    },
+    {
+      "id": "O22",
+      "name": "趣味数字商品",
+      "skills": [
+        "原创概念和幽默表达",
+        "视觉制作或轻量交互",
+        "商品说明和娱乐边界",
+        "小规模发布与受众测试",
+        "版权许可与交付退款"
+      ],
+      "skillPath": [
+        "选定一种社交表达场景，制作明确为娱乐用途的原创内容。",
+        "写清买家能获得的文件或功能，检查字体、图像及代码许可。",
+        "小范围展示并核对真实购买与分享，再决定是否形成系列。"
+      ],
+      "growthReason": "数字内容能重复交付，系列与个人风格可能积累识别度；复制容易且热度易衰退，持续性要靠真实购买验证。",
+      "firstExperiment": "制作一张原创电子卡片或一个轻量互动小作品，展示完整交付内容与使用方法，再观察是否有真实购买。",
+      "successSignal": "买家实际取得并使用作品，愿意分享或再次购买；退款原因能够解释，制作与获客成本可接受。",
+      "risk": "清楚说明是娱乐内容，不声称能充值智商、改变运气或产生不存在的效果。开源绘图代码的许可不包含任意素材、字体或品牌使用权。",
+      "repoKeys": [
+        "excalidraw/excalidraw",
+        "svgdotjs/svg.js"
+      ],
+      "resourceKeys": [
+        "b-cc-licenses",
+        "b-gumroad-help"
+      ]
+    },
+    {
+      "id": "O23",
+      "name": "平面设计、文案与材料制作",
+      "skills": [
+        "客户需求与受众理解",
+        "视觉层级和版式设计",
+        "文案结构与事实核对",
+        "可编辑文件和多格式交付",
+        "报价范围与修改管理"
+      ],
+      "skillPath": [
+        "选择一种已有作品支持的明确交付，梳理客户目标与参考。",
+        "建立文案、视觉、素材许可及导出质量检查清单。",
+        "向真实买方报价并记录交付、修改、验收和完整工时。"
+      ],
+      "growthReason": "行业理解、稳定客户与可复用模块可以提高客单和效率；通用低价服务容易受返工和工时限制。",
+      "firstExperiment": "用已有样例提供一类固定范围交付，写清页数、格式、素材责任和修改轮次，向一个真实买方报价。",
+      "successSignal": "客户付款并验收，编辑版与导出版都能使用；完整工时与返工原因可记录，报价能覆盖交付成本。",
+      "risk": "工具可提高制作效率，但不证明设计质量或事实准确。客户商标、图片、字体与文案素材需具有对应权利；不得伪造简历和业务数据。",
+      "repoKeys": [
+        "penpot/penpot",
+        "marp-team/marp-cli"
+      ],
+      "resourceKeys": [
+        "b-adobe-design",
+        "b-w3c-wcag"
+      ]
+    },
+    {
+      "id": "O24",
+      "name": "XR / 机器人数据与研发服务",
+      "skills": [
+        "三维场景与空间交互设计",
+        "Python和数据处理",
+        "仿真与传感器基础",
+        "轨迹或标注质量评估",
+        "任务基线和实验复现",
+        "研发协作与数据许可"
+      ],
+      "skillPath": [
+        "先与实际研发买方确定任务、数据规格、许可、基线与验收方法。",
+        "补齐仿真、编程与评估能力，用少量样本进入对方真实流程。",
+        "对照基线记录质量、失败、计算与人工成本，只有有价值才扩大数据。"
+      ],
+      "growthReason": "与特定任务有效关联的数据、评估能力和研发协作可能形成壁垒；样本数量和格式完整不等于训练或业务价值。",
+      "firstExperiment": "确认一项真实研发需求，制作少量合规样本，让买方按预先约定的方法与已有基线比较。",
+      "successSignal": "买方能复现实验并说明样本带来的具体任务价值，接受数据与许可条件，且愿意采购或继续合作。",
+      "risk": "专业门槛高，需要编程、仿真、物理或控制基础及领域合作。软件仅支持研发、仿真和数据处理，不代表机器人部署安全、设备条件或可用数据质量；先核对当前硬件、模型、数据许可和真实任务评估。",
+      "repoKeys": [
+        "isaac-sim/IsaacLab",
+        "huggingface/lerobot"
+      ],
+      "resourceKeys": [
+        "b-nvidia-groot",
+        "b-openxr"
+      ]
+    }
+  ],
+  "repos": [
+    {
+      "key": "calcom/cal.diy",
+      "name": "Cal.diy",
+      "url": "https://github.com/calcom/cal.diy",
+      "description": "开源预约排期系统，可研究可用时段、预约链接和日历整合。",
+      "usage": "支持服务预约和排期；实际履约、异常处理与客户信任仍需自行建立。",
+      "license": "MIT",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 50777,
+      "licenseVerified": true,
+      "updatedAt": "2026-11-13T19:35:07Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/calcom/cal.diy/blob/main/README.md",
+      "metadataDescription": "Scheduling infrastructure for absolutely everyone.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "frappe/erpnext",
+      "name": "erpnext",
+      "url": "https://github.com/frappe/erpnext",
+      "description": "开源企业业务管理系统候选。",
+      "usage": "用于客户、订单与库存等后台流程；需评估部署维护及许可，不应先为试单搭重系统。",
+      "license": "GPL-3.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 42113,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T17:09:16Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/frappe/erpnext/blob/develop/README.md",
+      "metadataDescription": "Free and Open Source Enterprise Resource Planning (ERP)",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "pretix/pretix",
+      "name": "pretix",
+      "url": "https://github.com/pretix/pretix",
+      "description": "活动票务和报名系统候选。",
+      "usage": "用于活动名额、订单及报名流程；不能代替活动内容、场地和参与者管理。",
+      "license": "许可证未识别，采用前查原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 2595,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-12T19:54:16Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/pretix/pretix/blob/master/README.rst",
+      "metadataDescription": "Ticket shop application for conferences, festivals, concerts, tech events, shows, exhibitions, workshops, barcamps, etc.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "grokability/snipe-it",
+      "name": "snipe-it",
+      "url": "https://github.com/grokability/snipe-it",
+      "description": "IT资产管理系统候选。",
+      "usage": "建立设备来源、状态、分配及交接台账；不代替设备检测与维修。",
+      "license": "AGPL-3.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 15365,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-10T23:58:38Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/grokability/snipe-it/blob/master/README.md",
+      "metadataDescription": "A free open source IT asset/license management system",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "Part-DB/Part-DB-server",
+      "name": "Part-DB-server",
+      "url": "https://github.com/Part-DB/Part-DB-server",
+      "description": "电子元件与零件管理系统候选。",
+      "usage": "用于维修材料、配件及库存记录；需核对实际功能是否适合小规模服务。",
+      "license": "AGPL-3.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 1881,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-10T21:39:25Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/Part-DB/Part-DB-server/blob/master/README.md",
+      "metadataDescription": "Part-DB is an Open source inventory management system for your electronic components",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "medusajs/medusa",
+      "name": "medusa",
+      "url": "https://github.com/medusajs/medusa",
+      "description": "可扩展电商后端项目候选。",
+      "usage": "构建商品、订单和店铺服务；支付、售后、获客和部署需独立验证。",
+      "license": "许可证未识别，采用前查原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 37696,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-11T20:25:46Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/medusajs/medusa/blob/develop/README.md",
+      "metadataDescription": "The world's most flexible commerce platform for agents and developers",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "woocommerce/woocommerce",
+      "name": "woocommerce",
+      "url": "https://github.com/woocommerce/woocommerce",
+      "description": "WordPress电商插件项目候选。",
+      "usage": "构建商品目录与订单流程；托管、插件许可和经营规则需要单独评估。",
+      "license": "GPL-2.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 10632,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T18:29:43Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/woocommerce/woocommerce/blob/trunk/README.md",
+      "metadataDescription": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "FreeCAD/FreeCAD",
+      "name": "FreeCAD",
+      "url": "https://github.com/FreeCAD/FreeCAD",
+      "description": "开源参数化三维设计工具候选。",
+      "usage": "辅助空间、部件和方案表达；不提供建筑或施工专业资格。",
+      "license": "LGPL-2.1",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 36491,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T17:42:35Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/FreeCAD/FreeCAD/blob/main/README.md",
+      "metadataDescription": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "IfcOpenShell/IfcOpenShell",
+      "name": "IfcOpenShell",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell",
+      "description": "IFC建筑信息模型解析和处理工具候选。",
+      "usage": "用于有明确格式需求的BIM数据协作；不替代工程设计及现场验收。",
+      "license": "LGPL-3.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 3055,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T13:53:32Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.9.0/README.md",
+      "metadataDescription": "Open source IFC library and geometry engine",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "farmOS/farmOS",
+      "name": "farmOS",
+      "url": "https://github.com/farmOS/farmOS",
+      "description": "农业记录管理平台候选。",
+      "usage": "用于地块、资产、活动和农业记录；不证明种养技术或经营收益。",
+      "license": "GPL-2.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 1400,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-11T14:02:36Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/farmOS/farmOS/blob/4.x/README.md",
+      "metadataDescription": "farmOS: A web-based farm record keeping application.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "ArduPilot/ardupilot",
+      "name": "ardupilot",
+      "url": "https://github.com/ArduPilot/ardupilot",
+      "description": "无人系统自动驾驶开源项目候选。",
+      "usage": "仅在具备专业条件时学习控制、仿真与数据流程；不等于获得飞行或作业许可。",
+      "license": "GPL-3.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 16562,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-11T10:28:24Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/ArduPilot/ardupilot/blob/master/README.md",
+      "metadataDescription": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "paperless-ngx/paperless-ngx",
+      "name": "paperless-ngx",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "description": "文档数字化和检索管理系统候选。",
+      "usage": "用于授权资料的OCR、标签与检索；需自行评估隐私、原件和备份策略。",
+      "license": "GPL-3.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 49224,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T15:12:56Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/paperless-ngx/paperless-ngx/blob/dev/README.md",
+      "metadataDescription": "A community-supported supercharged document management system: scan, index and archive all your documents",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "restic/restic",
+      "name": "restic",
+      "url": "https://github.com/restic/restic",
+      "description": "加密备份工具候选。",
+      "usage": "用于建立和测试备份恢复；配置成功不等于已经验证每份资料可恢复。",
+      "license": "BSD-2-Clause",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 37885,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-08T18:33:35Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/restic/restic/blob/master/README.md",
+      "metadataDescription": "Fast, secure, efficient backup program",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "photoprism/photoprism",
+      "name": "photoprism",
+      "url": "https://github.com/photoprism/photoprism",
+      "description": "自托管照片管理工具候选。",
+      "usage": "用于经授权的纪念照片分类与检索；隐私、模型和商业功能条件需核对。",
+      "license": "许可证未识别，采用前查原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 40538,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-12T20:18:58Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/photoprism/photoprism/blob/develop/README.md",
+      "metadataDescription": "AI-Powered Photos App 🌈💎✨",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "excalidraw/excalidraw",
+      "name": "excalidraw",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "description": "手绘风格绘图与编辑器项目候选。",
+      "usage": "用于趣味卡片、图解或轻量创作界面；核对素材及嵌入使用许可。",
+      "license": "MIT",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 137319,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T19:31:04Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/excalidraw/excalidraw/blob/master/README.md",
+      "metadataDescription": "Virtual whiteboard for sketching hand-drawn like diagrams",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "svgdotjs/svg.js",
+      "name": "svg.js",
+      "url": "https://github.com/svgdotjs/svg.js",
+      "description": "SVG图形处理JavaScript库候选。",
+      "usage": "用于制作原创电子卡片与轻量互动效果；需具备基本前端开发能力。",
+      "license": "许可证未识别，采用前查原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 11998,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-11T19:22:22Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/svgdotjs/svg.js/blob/master/README.md",
+      "metadataDescription": "The lightweight library for manipulating and animating SVG",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "penpot/penpot",
+      "name": "penpot",
+      "url": "https://github.com/penpot/penpot",
+      "description": "开源设计与原型平台候选。",
+      "usage": "用于版式、图形和协作交付；导出与客户编辑流程要实际测试。",
+      "license": "MPL-2.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 63433,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T16:58:12Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/penpot/penpot/blob/develop/README.md",
+      "metadataDescription": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "marp-team/marp-cli",
+      "name": "marp-cli",
+      "url": "https://github.com/marp-team/marp-cli",
+      "description": "Markdown演示文稿转换工具候选。",
+      "usage": "用于结构化演示材料与导出；要检查中文字体、分页和可编辑性需求。",
+      "license": "MIT",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 3969,
+      "licenseVerified": true,
+      "updatedAt": "2026-09-08T14:24:15Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/marp-team/marp-cli/blob/main/README.md",
+      "metadataDescription": "A CLI interface for Marp and Marpit based converters",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "isaac-sim/IsaacLab",
+      "name": "IsaacLab",
+      "url": "https://github.com/isaac-sim/IsaacLab",
+      "description": "机器人学习与仿真框架候选。",
+      "usage": "用于有专业协作和设备条件的研究实验；先核对平台、计算资源和任务适配。",
+      "license": "许可证未识别，采用前查原文",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 8838,
+      "licenseVerified": false,
+      "updatedAt": "2026-12-12T19:20:18Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/isaac-sim/IsaacLab/blob/main/README.md",
+      "metadataDescription": "Unified framework for robot learning with multi-physics/renderer support",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "huggingface/lerobot",
+      "name": "lerobot",
+      "url": "https://github.com/huggingface/lerobot",
+      "description": "机器人学习、数据与训练工具项目候选。",
+      "usage": "用于学习机器人数据流程及复现实验；机器人硬件、数据质量与安全需独立验证。",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "stars": 29418,
+      "licenseVerified": true,
+      "updatedAt": "2026-12-12T03:27:45Z",
+      "archived": false,
+      "readmeUrl": "https://github.com/huggingface/lerobot/blob/main/README.md",
+      "metadataDescription": "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    }
+  ],
+  "resources": [
+    {
+      "id": "b-rover",
+      "title": "Rover · 宠物照护安全与社区责任",
+      "url": "https://www.rover.com/blog/safety/",
+      "publisher": "Rover",
+      "kind": "平台",
+      "summary": "参考宠物照护的预约前沟通、详细照护说明、紧急联系人、沟通留痕与异常支持；平台保障不会自动延伸到个人在其他市场的服务。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "Web读取官方正文179行；已替换旧入口。"
+    },
+    {
+      "id": "b-petsit",
+      "title": "Pet Sitters International",
+      "url": "https://www.petsit.com/",
+      "publisher": "Pet Sitters International",
+      "kind": "平台",
+      "summary": "参考宠物照护从业培训与业务资源；当地要求和实际服务能力仍需核实。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Pet Sitters International, the leading pet-sitter association"
+    },
+    {
+      "id": "b-who-icope",
+      "title": "Integrated care for older people (ICOPE)",
+      "url": "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/ageing-and-health/integrated-care-for-older-people-icope",
+      "publisher": "World Health Organization",
+      "kind": "规范",
+      "summary": "了解以老年人为中心的照护思路与专业评估背景，不直接充当助浴操作训练。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Ageing and Health"
+    },
+    {
+      "id": "b-cdc-steadi",
+      "title": "STEADI — Older Adult Fall Prevention",
+      "url": "https://www.cdc.gov/steadi/about/index.html",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "kind": "规范",
+      "summary": "了解老年人跌倒风险及专业预防资料；不能替代服务对象评估与当地照护规范。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；About STEADI | STEADI - Older Adult Fall Prevention | CDC"
+    },
+    {
+      "id": "b-eventbrite-guidelines",
+      "title": "Eventbrite Community Guidelines",
+      "url": "https://www.eventbrite.com/help/en-us/articles/105269/community-guidelines/",
+      "publisher": "Eventbrite",
+      "kind": "规范",
+      "summary": "参考活动平台的内容、参与者及组织规则；具体活动与条款以当前官方页面为准。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Eventbrite"
+    },
+    {
+      "id": "b-who-pfa",
+      "title": "Psychological first aid: Guide for field workers",
+      "url": "https://www.who.int/publications/i/item/9789241548205",
+      "publisher": "World Health Organization",
+      "kind": "规范",
+      "summary": "了解支持性沟通与帮助边界；不赋予心理咨询或治疗资格。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Psychological first aid: Guide for field workers"
+    },
+    {
+      "id": "b-ifixit",
+      "title": "iFixit Repair Guides",
+      "url": "https://www.ifixit.com/Guide",
+      "publisher": "iFixit",
+      "kind": "平台",
+      "summary": "参考具体设备的维修说明与拆解知识；动手前需核对型号、风险和授权。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Repair Manuals for Every Thing - iFixit"
+    },
+    {
+      "id": "b-nist-media",
+      "title": "NIST SP 800-88 Revision 2 — Guidelines for Media Sanitization",
+      "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+      "publisher": "National Institute of Standards and Technology",
+      "kind": "规范",
+      "summary": "参考设备数据清除的专业方法与记录要求；操作前应阅读完整版本并核对适用介质。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；SP 800-88 Rev. 2, Guidelines for Media Sanitization | CSRC"
+    },
+    {
+      "id": "b-shopify-dropshipping",
+      "title": "Shopify · 代发经营说明",
+      "url": "https://help.shopify.com/en/manual/products/dropshipping",
+      "publisher": "Shopify",
+      "kind": "平台",
+      "summary": "供应商可直接发货，商家仍需负责客户服务、订单追踪与供应商核验；平台功能不代表个人销量或利润。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "命令行直访403；Web读取官方正文34行。"
+    },
+    {
+      "id": "b-ftc-endorsements",
+      "title": "Endorsements, Influencers, and Reviews",
+      "url": "https://www.ftc.gov/business-guidance/advertising-marketing/endorsements-influencers-reviews",
+      "publisher": "US Federal Trade Commission",
+      "kind": "规范",
+      "summary": "参考商业推荐关系披露与真实评价原则；具体适用法律按目标市场核对。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Endorsements, Influencers, and Reviews | Federal Trade Commission"
+    },
+    {
+      "id": "b-buildingsmart-ifc",
+      "title": "Industry Foundation Classes (IFC)",
+      "url": "https://technical.buildingsmart.org/standards/ifc/",
+      "publisher": "buildingSMART International",
+      "kind": "规范",
+      "summary": "了解建筑信息交换标准与格式协作；不是工程能力或合规认证。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Industry Foundation Classes (IFC) - buildingSMART Technical"
+    },
+    {
+      "id": "b-airbnb-help",
+      "title": "Airbnb Help Center",
+      "url": "https://www.airbnb.com/help",
+      "publisher": "Airbnb",
+      "kind": "平台",
+      "summary": "作为出租运营及房东责任资料入口，具体市场政策与当地租赁要求须逐项确认。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Airbnb: Vacation Rentals, Cabins, Beach Houses, Unique Homes & Experiences"
+    },
+    {
+      "id": "b-fao-eagriculture",
+      "title": "FAO e-Agriculture",
+      "url": "https://www.fao.org/e-agriculture/",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "kind": "研究",
+      "summary": "参考农业数字服务与知识交流；案例不代表本地作业需求或经营收益。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Homepage | e-Agriculture | Food and Agriculture Organization of the United Nations"
+    },
+    {
+      "id": "b-faa-commercial-uas",
+      "title": "FAA — Commercial Operators Including Part 107",
+      "url": "https://www.faa.gov/uas/commercial_operators",
+      "publisher": "US Federal Aviation Administration",
+      "kind": "规范",
+      "summary": "展示商用无人机操作存在专业要求；美国规范不能代替中国飞行与作业要求。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Certificated Remote Pilots including Commercial Operators | Federal Aviation Administration"
+    },
+    {
+      "id": "b-ndsa-levels",
+      "title": "Levels of Digital Preservation",
+      "url": "https://ndsa.org/publications/levels-of-digital-preservation/",
+      "publisher": "National Digital Stewardship Alliance",
+      "kind": "规范",
+      "summary": "参考存储、完整性、控制、元数据和内容保存检查维度；个人流程需简化适配。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Levels of Digital Preservation"
+    },
+    {
+      "id": "b-apple-legacy",
+      "title": "Add a Legacy Contact for your Apple Account",
+      "url": "https://support.apple.com/en-us/102631",
+      "publisher": "Apple",
+      "kind": "规范",
+      "summary": "参考平台如何处理数字遗产联系人与访问；以当前账号规则及合法授权为准。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；How to add a Legacy Contact for your Apple Account - Apple Support"
+    },
+    {
+      "id": "b-iaopc",
+      "title": "IAOPCC · 宠物善后伦理守则",
+      "url": "https://cdn.ymaws.com/www.iaopc.com/resource/resmgr/code_of_ethics_edited.pdf",
+      "publisher": "IAOPCC",
+      "kind": "平台",
+      "summary": "参考尊严、同理、保密、设施、透明信息和服务记录等职业原则。文件未列修订日期，不能当作最新版本或当地经营许可。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "本轮Web读取官方1页PDF；原主页403。"
+    },
+    {
+      "id": "b-iaahpc",
+      "title": "International Association for Animal Hospice and Palliative Care",
+      "url": "https://iaahpc.org/",
+      "publisher": "IAAHPC",
+      "kind": "平台",
+      "summary": "参考宠物临终照护与家庭支持的专业背景；善后协调应与实际专业方合作。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Veterinary Hospice Membership | IAAHPC"
+    },
+    {
+      "id": "b-cc-licenses",
+      "title": "Creative Commons — Licenses",
+      "url": "https://creativecommons.org/share-your-work/cclicenses/",
+      "publisher": "Creative Commons",
+      "kind": "规范",
+      "summary": "理解素材许可的署名、改编和商业使用条件；每份素材需核对实际授权。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Sharing Openly, Sharing Globally - Creative Commons"
+    },
+    {
+      "id": "b-gumroad-help",
+      "title": "Gumroad Help Center",
+      "url": "https://gumroad.com/help",
+      "publisher": "Gumroad",
+      "kind": "平台",
+      "summary": "数字商品发布与交付资料入口；采用前应核对当前准入、费用、结算和退款条款。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Gumroad Help Center"
+    },
+    {
+      "id": "b-adobe-design",
+      "title": "Adobe — Graphic Design",
+      "url": "https://www.adobe.com/creativecloud/design.html",
+      "publisher": "Adobe",
+      "kind": "平台",
+      "summary": "参考设计工作流与官方产品资源；工具能力不等于可交付设计质量。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Industry-leading graphic design apps for designers | Adobe"
+    },
+    {
+      "id": "b-w3c-wcag",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "publisher": "World Wide Web Consortium",
+      "kind": "规范",
+      "summary": "数字材料与网页的可感知、可操作、可理解及健壮性参考；适用范围应按交付类型选择。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Web Content Accessibility Guidelines (WCAG) 2.2"
+    },
+    {
+      "id": "b-nvidia-groot",
+      "title": "Building a Synthetic Motion Generation Pipeline for Humanoid Robot Learning",
+      "url": "https://developer.nvidia.com/blog/building-a-synthetic-motion-generation-pipeline-for-humanoid-robot-learning/",
+      "publisher": "NVIDIA",
+      "kind": "案例",
+      "summary": "参考遥操作、示范、仿真、合成轨迹和训练评估链路；特定实验结果不代表个人收入或通用数据价值。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Building a Synthetic Motion Generation Pipeline for Humanoid Robot Learning | NVIDIA Technical Blog"
+    },
+    {
+      "id": "b-openxr",
+      "title": "OpenXR Overview and Specification",
+      "url": "https://www.khronos.org/openxr/",
+      "publisher": "Khronos Group",
+      "kind": "规范",
+      "summary": "了解XR设备与运行时接口标准；标准符合性不代表轨迹对机器人任务有效。",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；OpenXR - High-performance access to AR and VR —collectively known as XR— platforms and devices"
+    }
+  ],
+  "researchStatus": {
+    "checkedAt": "2026-12-13",
+    "state": "当日来源核验完成；不代表项目已安装或经营效果已验证",
+    "method": "主进程GitHub元数据及README、官方页面；受限入口补用Web原文通道"
+  }
+}

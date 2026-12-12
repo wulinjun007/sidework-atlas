@@ -1,0 +1,572 @@
+[
+  {
+    "label": "AI工作流与自动化",
+    "query": "topic:workflow-automation archived:false",
+    "date": "2026-12-13",
+    "ranking": "Star数降序；公开、非归档仓库；Star不是质量分数",
+    "url": "https://github.com/search?q=topic%3Aworkflow-automation%20archived%3Afalse&type=repositories&s=stars&o=desc",
+    "totalCount": 11668,
+    "repos": [
+      {
+        "rank": 1,
+        "key": "n8n-io/n8n",
+        "url": "https://github.com/n8n-io/n8n",
+        "stars": 213953,
+        "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 2,
+        "key": "Significant-Gravitas/AutoGPT",
+        "url": "https://github.com/Significant-Gravitas/AutoGPT",
+        "stars": 188474,
+        "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 3,
+        "key": "harry0703/MoneyPrinterTurbo",
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+        "stars": 148940,
+        "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+        "license": "MIT",
+        "applicability": "候选用途：利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 4,
+        "key": "paperclipai/paperclip",
+        "url": "https://github.com/paperclipai/paperclip",
+        "stars": 121314,
+        "description": "The open-source app everyone uses to manage agents at work",
+        "license": "MIT",
+        "applicability": "候选用途：The open-source app everyone uses to manage agents at work。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 5,
+        "key": "ComposioHQ/awesome-claude-skills",
+        "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+        "stars": 81531,
+        "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+        "license": null,
+        "applicability": "候选用途：A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 6,
+        "key": "HKUDS/nanobot",
+        "url": "https://github.com/HKUDS/nanobot",
+        "stars": 50721,
+        "description": "Your lightweight open-source personal agent.",
+        "license": "MIT",
+        "applicability": "候选用途：Your lightweight open-source personal agent.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 7,
+        "key": "ToolJet/ToolJet",
+        "url": "https://github.com/ToolJet/ToolJet",
+        "stars": 41383,
+        "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
+        "license": "AGPL-3.0",
+        "applicability": "候选用途：Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 8,
+        "key": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2",
+        "stars": 36623,
+        "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
+        "license": "MIT",
+        "applicability": "候选用途：Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 9,
+        "key": "Budibase/budibase",
+        "url": "https://github.com/Budibase/budibase",
+        "stars": 28469,
+        "description": "AI agents, automations and apps that run your operations. Model agnostic.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：AI agents, automations and apps that run your operations. Model agnostic.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 10,
+        "key": "enescingoz/awesome-n8n-templates",
+        "url": "https://github.com/enescingoz/awesome-n8n-templates",
+        "stars": 26793,
+        "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 11,
+        "key": "activepieces/activepieces",
+        "url": "https://github.com/activepieces/activepieces",
+        "stars": 26045,
+        "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 12,
+        "key": "nocobase/nocobase",
+        "url": "https://github.com/nocobase/nocobase",
+        "stars": 25251,
+        "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 13,
+        "key": "temporalio/temporal",
+        "url": "https://github.com/temporalio/temporal",
+        "stars": 25033,
+        "description": "Temporal service",
+        "license": "MIT",
+        "applicability": "候选用途：Temporal service。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 14,
+        "key": "HBAI-Ltd/Toonflow-app",
+        "url": "https://github.com/HBAI-Ltd/Toonflow-app",
+        "stars": 24293,
+        "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
+        "license": "MIT",
+        "applicability": "候选用途：短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 15,
+        "key": "cft0808/edict",
+        "url": "https://github.com/cft0808/edict",
+        "stars": 17171,
+        "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails",
+        "license": "MIT",
+        "applicability": "候选用途：🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 16,
+        "key": "triggerdotdev/trigger.dev",
+        "url": "https://github.com/triggerdotdev/trigger.dev",
+        "stars": 16947,
+        "description": "Trigger.dev – build and deploy durable AI agents and workflows",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：Trigger.dev – build and deploy durable AI agents and workflows。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 17,
+        "key": "dagster-io/dagster",
+        "url": "https://github.com/dagster-io/dagster",
+        "stars": 16541,
+        "description": "An orchestration platform for the development, production, and observation of data assets.",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：An orchestration platform for the development, production, and observation of data assets.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 18,
+        "key": "alicevision/Meshroom",
+        "url": "https://github.com/alicevision/Meshroom",
+        "stars": 13161,
+        "description": "Node-based Visual Programming Toolbox",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Node-based Visual Programming Toolbox。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 19,
+        "key": "keephq/keep",
+        "url": "https://github.com/keephq/keep",
+        "stars": 12608,
+        "description": "The open-source AIOps and alert management platform",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：The open-source AIOps and alert management platform。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 20,
+        "key": "EKKOLearnAI/ekko-studio",
+        "url": "https://github.com/EKKOLearnAI/ekko-studio",
+        "stars": 11970,
+        "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      }
+    ]
+  },
+  {
+    "label": "视频创作工具",
+    "query": "topic:video-editing archived:false",
+    "date": "2026-12-13",
+    "ranking": "Star数降序；公开、非归档仓库；Star不是质量分数",
+    "url": "https://github.com/search?q=topic%3Avideo-editing%20archived%3Afalse&type=repositories&s=stars&o=desc",
+    "totalCount": 5887,
+    "repos": [
+      {
+        "rank": 1,
+        "key": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "stars": 99072,
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 2,
+        "key": "hypit-ai/hypit",
+        "url": "https://github.com/hypit-ai/hypit",
+        "stars": 33138,
+        "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 3,
+        "key": "jub0t/Concat",
+        "url": "https://github.com/jub0t/Concat",
+        "stars": 26821,
+        "description": "The open-source CapCut alternative (with MCP).",
+        "license": "AGPL-3.0",
+        "applicability": "候选用途：The open-source CapCut alternative (with MCP).。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 4,
+        "key": "storytold/filmcraft",
+        "url": "https://github.com/storytold/filmcraft",
+        "stars": 19822,
+        "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 5,
+        "key": "KlingAIResearch/LivePortrait",
+        "url": "https://github.com/KlingAIResearch/LivePortrait",
+        "stars": 19745,
+        "description": "Bring portraits to life!",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Bring portraits to life!。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 6,
+        "key": "nexu-io/openmotion",
+        "url": "https://github.com/nexu-io/openmotion",
+        "stars": 19725,
+        "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 7,
+        "key": "JuneYaooo/rea-video",
+        "url": "https://github.com/JuneYaooo/rea-video",
+        "stars": 18461,
+        "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 8,
+        "key": "kajisho5/ffmpeg-skill",
+        "url": "https://github.com/kajisho5/ffmpeg-skill",
+        "stars": 16193,
+        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+        "license": "MIT",
+        "applicability": "候选用途：Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 9,
+        "key": "Zulko/moviepy",
+        "url": "https://github.com/Zulko/moviepy",
+        "stars": 15306,
+        "description": "Video editing with Python",
+        "license": "MIT",
+        "applicability": "候选用途：Video editing with Python。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 10,
+        "key": "krillinai/OpenCreator",
+        "url": "https://github.com/krillinai/OpenCreator",
+        "stars": 15059,
+        "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 11,
+        "key": "mutonby/openshorts",
+        "url": "https://github.com/mutonby/openshorts",
+        "stars": 10494,
+        "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
+        "license": "MIT",
+        "applicability": "候选用途：Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 12,
+        "key": "getopenscreen/openscreen",
+        "url": "https://github.com/getopenscreen/openscreen",
+        "stars": 9363,
+        "description": "Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.",
+        "license": "MIT",
+        "applicability": "候选用途：Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 13,
+        "key": "RayVentura/ShortGPT",
+        "url": "https://github.com/RayVentura/ShortGPT",
+        "stars": 8260,
+        "description": "🚀🎬 ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation",
+        "license": "MIT",
+        "applicability": "候选用途：🚀🎬 ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 14,
+        "key": "nadermx/backgroundremover",
+        "url": "https://github.com/nadermx/backgroundremover",
+        "stars": 8215,
+        "description": "Background Remover lets you Remove Background from images and video using AI with a simple command line interface that is free and open source.",
+        "license": "MIT",
+        "applicability": "候选用途：Background Remover lets you Remove Background from images and video using AI with a simple command line interface that is free and open source.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 15,
+        "key": "OpenTalker/video-retalking",
+        "url": "https://github.com/OpenTalker/video-retalking",
+        "stars": 7307,
+        "description": "[SIGGRAPH Asia 2022] VideoReTalking: Audio-based Lip Synchronization for Talking Head Video Editing In the Wild",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：[SIGGRAPH Asia 2022] VideoReTalking: Audio-based Lip Synchronization for Talking Head Video Editing In the Wild。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 16,
+        "key": "OpenShot/openshot-qt",
+        "url": "https://github.com/OpenShot/openshot-qt",
+        "stars": 6930,
+        "description": "OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 17,
+        "key": "Anil-matcha/AI-Youtube-Shorts-Generator",
+        "url": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
+        "stars": 6782,
+        "description": "Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no watermarks, no per-clip credits.",
+        "license": "MIT",
+        "applicability": "候选用途：Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no watermarks, no per-clip credits.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 18,
+        "key": "modelscope/FunClip",
+        "url": "https://github.com/modelscope/FunClip",
+        "stars": 6696,
+        "description": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.",
+        "license": "MIT",
+        "applicability": "候选用途：FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 19,
+        "key": "WyattBlue/auto-editor",
+        "url": "https://github.com/WyattBlue/auto-editor",
+        "stars": 6407,
+        "description": "Effort free video editing!",
+        "license": "Unlicense",
+        "applicability": "候选用途：Effort free video editing!。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 20,
+        "key": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "stars": 6292,
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      }
+    ]
+  },
+  {
+    "label": "游戏与互动创作",
+    "query": "topic:game-engine archived:false",
+    "date": "2026-12-13",
+    "ranking": "Star数降序；公开、非归档仓库；Star不是质量分数",
+    "url": "https://github.com/search?q=topic%3Agame-engine%20archived%3Afalse&type=repositories&s=stars&o=desc",
+    "totalCount": 10415,
+    "repos": [
+      {
+        "rank": 1,
+        "key": "godotengine/godot",
+        "url": "https://github.com/godotengine/godot",
+        "stars": 122010,
+        "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+        "license": "MIT",
+        "applicability": "候选用途：Godot Engine – Multi-platform 2D and 3D game engine。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 2,
+        "key": "ocornut/imgui",
+        "url": "https://github.com/ocornut/imgui",
+        "stars": 77454,
+        "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
+        "license": "MIT",
+        "applicability": "候选用途：Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 3,
+        "key": "bevyengine/bevy",
+        "url": "https://github.com/bevyengine/bevy",
+        "stars": 50384,
+        "description": "A refreshingly simple data-driven game engine built in Rust",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：A refreshingly simple data-driven game engine built in Rust。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 4,
+        "key": "raysan5/raylib",
+        "url": "https://github.com/raysan5/raylib",
+        "stars": 35970,
+        "description": "A simple and easy-to-use library to enjoy videogames programming",
+        "license": "Zlib",
+        "applicability": "候选用途：A simple and easy-to-use library to enjoy videogames programming。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 5,
+        "key": "4ian/GDevelop",
+        "url": "https://github.com/4ian/GDevelop",
+        "stars": 29947,
+        "description": "🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 6,
+        "key": "BabylonJS/Babylon.js",
+        "url": "https://github.com/BabylonJS/Babylon.js",
+        "stars": 26644,
+        "description": "Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 7,
+        "key": "libgdx/libgdx",
+        "url": "https://github.com/libgdx/libgdx",
+        "stars": 25614,
+        "description": "Desktop/Android/HTML5/iOS Java game development framework",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：Desktop/Android/HTML5/iOS Java game development framework。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 8,
+        "key": "cocos2d/cocos2d-x",
+        "url": "https://github.com/cocos2d/cocos2d-x",
+        "stars": 19284,
+        "description": "Cocos2d-x is a suite of open-source, cross-platform, game-development tools utilized by millions of developers across the globe. Its core has evolved to serve as the foundation for Cocos Creator 1.x & 2.x.",
+        "license": null,
+        "applicability": "候选用途：Cocos2d-x is a suite of open-source, cross-platform, game-development tools utilized by millions of developers across the globe. Its core has evolved to serve as the foundation for Cocos Creator 1.x & 2.x.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 9,
+        "key": "kitao/pyxel",
+        "url": "https://github.com/kitao/pyxel",
+        "stars": 18730,
+        "description": "A retro game engine for Python",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：A retro game engine for Python。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 10,
+        "key": "ellisonleao/magictools",
+        "url": "https://github.com/ellisonleao/magictools",
+        "stars": 18019,
+        "description": ":video_game: :pencil: A list of Game Development resources to make magic happen.",
+        "license": "MIT",
+        "applicability": "候选用途：:video_game: :pencil: A list of Game Development resources to make magic happen.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 11,
+        "key": "OpenRA/OpenRA",
+        "url": "https://github.com/OpenRA/OpenRA",
+        "stars": 17965,
+        "description": "Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.",
+        "license": "GPL-3.0",
+        "applicability": "候选用途：Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 12,
+        "key": "aframevr/aframe",
+        "url": "https://github.com/aframevr/aframe",
+        "stars": 17743,
+        "description": ":a: Web framework for building virtual reality experiences.",
+        "license": "MIT",
+        "applicability": "候选用途：:a: Web framework for building virtual reality experiences.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 13,
+        "key": "playcanvas/engine",
+        "url": "https://github.com/playcanvas/engine",
+        "stars": 17476,
+        "description": "Open-source web graphics engine built on WebGPU and WebGL2",
+        "license": "MIT",
+        "applicability": "候选用途：Open-source web graphics engine built on WebGPU and WebGL2。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 14,
+        "key": "MonoGame/MonoGame",
+        "url": "https://github.com/MonoGame/MonoGame",
+        "stars": 14716,
+        "description": "One framework for creating powerful cross-platform games.",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：One framework for creating powerful cross-platform games.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 15,
+        "key": "SFTtech/openage",
+        "url": "https://github.com/SFTtech/openage",
+        "stars": 14685,
+        "description": "Clone of the Age of Empires II engine 🚀 ",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Clone of the Age of Empires II engine 🚀 。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 16,
+        "key": "luanti-org/luanti",
+        "url": "https://github.com/luanti-org/luanti",
+        "stars": 13962,
+        "description": "Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation",
+        "license": "NOASSERTION",
+        "applicability": "候选用途：Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 17,
+        "key": "hajimehoshi/ebiten",
+        "url": "https://github.com/hajimehoshi/ebiten",
+        "stars": 13707,
+        "description": "A dead simple 2D game engine for Go",
+        "license": "Apache-2.0",
+        "applicability": "候选用途：A dead simple 2D game engine for Go。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 18,
+        "key": "skypjack/entt",
+        "url": "https://github.com/skypjack/entt",
+        "stars": 13324,
+        "description": "Gaming meets modern C++ - a fast and reliable entity component system (ECS) and much more",
+        "license": "MIT",
+        "applicability": "候选用途：Gaming meets modern C++ - a fast and reliable entity component system (ECS) and much more。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 19,
+        "key": "jrouwe/JoltPhysics",
+        "url": "https://github.com/jrouwe/JoltPhysics",
+        "stars": 13080,
+        "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+        "license": "MIT",
+        "applicability": "候选用途：A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      },
+      {
+        "rank": 20,
+        "key": "boardgameio/boardgame.io",
+        "url": "https://github.com/boardgameio/boardgame.io",
+        "stars": 12508,
+        "description": "State Management and Multiplayer Networking for Turn-Based Games",
+        "license": "MIT",
+        "applicability": "候选用途：State Management and Multiplayer Networking for Turn-Based Games。仅为该主题热度候选，是否适合具体方向需另核任务、许可证和交付条件。"
+      }
+    ]
+  }
+]

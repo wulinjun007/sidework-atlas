@@ -1,0 +1,794 @@
+{
+  "checkedAt": "2026-12-13",
+  "meaning": "记录源页面和仓库事实的读取；不等于项目运行、经营资格或收入验证",
+  "repositories": [
+    {
+      "key": "microsoft/fluentui",
+      "url": "https://github.com/microsoft/fluentui",
+      "readmeUrl": "https://github.com/microsoft/fluentui/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "许可证未识别，采用前查原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "storybookjs/storybook",
+      "url": "https://github.com/storybookjs/storybook",
+      "readmeUrl": "https://github.com/storybookjs/storybook/blob/next/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MIT",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "carbon-design-system/carbon",
+      "url": "https://github.com/carbon-design-system/carbon",
+      "readmeUrl": "https://github.com/carbon-design-system/carbon/blob/main/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "Apache-2.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "dequelabs/axe-core",
+      "url": "https://github.com/dequelabs/axe-core",
+      "readmeUrl": "https://github.com/dequelabs/axe-core/blob/develop/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MPL-2.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "style-dictionary/style-dictionary",
+      "url": "https://github.com/style-dictionary/style-dictionary",
+      "readmeUrl": "https://github.com/style-dictionary/style-dictionary/blob/main/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "Apache-2.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "readmeUrl": "https://github.com/n8n-io/n8n/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "自定义许可；商业用途需核原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "readmeUrl": "https://github.com/langgenius/dify/blob/main/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "自定义许可；商业用途需核原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "vercel/next.js",
+      "url": "https://github.com/vercel/next.js",
+      "readmeUrl": "https://github.com/vercel/next.js/blob/canary/readme.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MIT",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "supabase/supabase",
+      "url": "https://github.com/supabase/supabase",
+      "readmeUrl": "https://github.com/supabase/supabase/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "Apache-2.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "outline/outline",
+      "url": "https://github.com/outline/outline",
+      "readmeUrl": "https://github.com/outline/outline/blob/main/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "自定义许可；商业用途需核原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "readmeUrl": "https://github.com/microsoft/markitdown/blob/main/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MIT",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "Comfy-Org/ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "readmeUrl": "https://github.com/Comfy-Org/ComfyUI/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "GPL-3.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "mifi/lossless-cut",
+      "url": "https://github.com/mifi/lossless-cut",
+      "readmeUrl": "https://github.com/mifi/lossless-cut/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "GPL-2.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "Zettlr/Zettlr",
+      "url": "https://github.com/Zettlr/Zettlr",
+      "readmeUrl": "https://github.com/Zettlr/Zettlr/blob/develop/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "GPL-3.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "laurent22/joplin",
+      "url": "https://github.com/laurent22/joplin",
+      "readmeUrl": "https://github.com/laurent22/joplin/blob/dev/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "许可证未识别，采用前查原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "godotengine/godot",
+      "url": "https://github.com/godotengine/godot",
+      "readmeUrl": "https://github.com/godotengine/godot/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MIT",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "inkle/ink",
+      "url": "https://github.com/inkle/ink",
+      "readmeUrl": "https://github.com/inkle/ink/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MIT",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "KDE/krita",
+      "url": "https://github.com/KDE/krita",
+      "readmeUrl": "https://github.com/KDE/krita/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "GPL-3.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "inkscape/inkscape",
+      "url": "https://github.com/inkscape/inkscape",
+      "readmeUrl": "https://github.com/inkscape/inkscape/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "许可证未识别，采用前查原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "blender/blender",
+      "url": "https://github.com/blender/blender",
+      "readmeUrl": "https://github.com/blender/blender/blob/main/.github/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "许可证未识别，采用前查原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "FreeCAD/FreeCAD",
+      "url": "https://github.com/FreeCAD/FreeCAD",
+      "readmeUrl": "https://github.com/FreeCAD/FreeCAD/blob/main/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "LGPL-2.1",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "frappe/erpnext",
+      "url": "https://github.com/frappe/erpnext",
+      "readmeUrl": "https://github.com/frappe/erpnext/blob/develop/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "GPL-3.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "grocy/grocy",
+      "url": "https://github.com/grocy/grocy",
+      "readmeUrl": "https://github.com/grocy/grocy/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MIT",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "calcom/cal.diy",
+      "url": "https://github.com/calcom/cal.diy",
+      "readmeUrl": "https://github.com/calcom/cal.diy/blob/main/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MIT",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "pretix/pretix",
+      "url": "https://github.com/pretix/pretix",
+      "readmeUrl": "https://github.com/pretix/pretix/blob/master/README.rst",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "许可证未识别，采用前查原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "grokability/snipe-it",
+      "url": "https://github.com/grokability/snipe-it",
+      "readmeUrl": "https://github.com/grokability/snipe-it/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "AGPL-3.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "Part-DB/Part-DB-server",
+      "url": "https://github.com/Part-DB/Part-DB-server",
+      "readmeUrl": "https://github.com/Part-DB/Part-DB-server/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "AGPL-3.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "medusajs/medusa",
+      "url": "https://github.com/medusajs/medusa",
+      "readmeUrl": "https://github.com/medusajs/medusa/blob/develop/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "许可证未识别，采用前查原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "woocommerce/woocommerce",
+      "url": "https://github.com/woocommerce/woocommerce",
+      "readmeUrl": "https://github.com/woocommerce/woocommerce/blob/trunk/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "GPL-2.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "IfcOpenShell/IfcOpenShell",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell",
+      "readmeUrl": "https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.9.0/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "LGPL-3.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "farmOS/farmOS",
+      "url": "https://github.com/farmOS/farmOS",
+      "readmeUrl": "https://github.com/farmOS/farmOS/blob/4.x/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "GPL-2.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "ArduPilot/ardupilot",
+      "url": "https://github.com/ArduPilot/ardupilot",
+      "readmeUrl": "https://github.com/ArduPilot/ardupilot/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "GPL-3.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "paperless-ngx/paperless-ngx",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "readmeUrl": "https://github.com/paperless-ngx/paperless-ngx/blob/dev/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "GPL-3.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "restic/restic",
+      "url": "https://github.com/restic/restic",
+      "readmeUrl": "https://github.com/restic/restic/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "BSD-2-Clause",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "photoprism/photoprism",
+      "url": "https://github.com/photoprism/photoprism",
+      "readmeUrl": "https://github.com/photoprism/photoprism/blob/develop/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "许可证未识别，采用前查原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "excalidraw/excalidraw",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "readmeUrl": "https://github.com/excalidraw/excalidraw/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MIT",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "svgdotjs/svg.js",
+      "url": "https://github.com/svgdotjs/svg.js",
+      "readmeUrl": "https://github.com/svgdotjs/svg.js/blob/master/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "许可证未识别，采用前查原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "penpot/penpot",
+      "url": "https://github.com/penpot/penpot",
+      "readmeUrl": "https://github.com/penpot/penpot/blob/develop/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MPL-2.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "marp-team/marp-cli",
+      "url": "https://github.com/marp-team/marp-cli",
+      "readmeUrl": "https://github.com/marp-team/marp-cli/blob/main/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "MIT",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "isaac-sim/IsaacLab",
+      "url": "https://github.com/isaac-sim/IsaacLab",
+      "readmeUrl": "https://github.com/isaac-sim/IsaacLab/blob/main/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "许可证未识别，采用前查原文",
+      "licenseVerified": false,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    },
+    {
+      "key": "huggingface/lerobot",
+      "url": "https://github.com/huggingface/lerobot",
+      "readmeUrl": "https://github.com/huggingface/lerobot/blob/main/README.md",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "license": "Apache-2.0",
+      "licenseVerified": true,
+      "verificationNote": "已读取当日仓库元数据和非空README；未安装或运行项目"
+    }
+  ],
+  "references": [
+    {
+      "id": "xbox-xag",
+      "title": "Xbox Accessibility Guidelines（公开存档）",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/guidelines",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "本轮已通过Web读取官方正文；旧地址404已修复。"
+    },
+    {
+      "id": "google-driving",
+      "title": "Design for Driving",
+      "url": "https://developers.google.com/cars/design",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Design for Driving  |  Google for Developers"
+    },
+    {
+      "id": "wcag22",
+      "title": "Web Content Accessibility Guidelines 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Web Content Accessibility Guidelines (WCAG) 2.2"
+    },
+    {
+      "id": "govuk-service",
+      "title": "Service Standard",
+      "url": "https://www.gov.uk/service-manual/service-standard",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Service Standard - Service Manual - GOV.UK"
+    },
+    {
+      "id": "figma-plugin-docs",
+      "title": "Figma Plugin API Documentation",
+      "url": "https://developers.figma.com/docs/plugins/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Introduction | Developer Docs"
+    },
+    {
+      "id": "design-tokens-format",
+      "title": "Design Tokens Format Module",
+      "url": "https://www.designtokens.org/tr/drafts/format/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Design Tokens Format Module 2025.10"
+    },
+    {
+      "id": "n8n-docs",
+      "title": "n8n Documentation",
+      "url": "https://docs.n8n.io/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；n8n Docs"
+    },
+    {
+      "id": "dify-docs",
+      "title": "Dify Documentation",
+      "url": "https://docs.dify.ai/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Dify Documentation - Dify Docs"
+    },
+    {
+      "id": "mdn-learn",
+      "title": "Learn Web Development",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Learn web development | MDN"
+    },
+    {
+      "id": "webdev-learn",
+      "title": "web.dev Learn",
+      "url": "https://web.dev/learn",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Learn web development  |  web.dev"
+    },
+    {
+      "id": "diataxis",
+      "title": "Diátaxis Documentation Framework",
+      "url": "https://diataxis.fr/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Diátaxis"
+    },
+    {
+      "id": "unesco-oer",
+      "title": "Open Educational Resources",
+      "url": "https://www.unesco.org/en/open-educational-resources",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Open Educational Resources | UNESCO"
+    },
+    {
+      "id": "youtube-monetization",
+      "title": "YouTube Channel Monetization Policies",
+      "url": "https://support.google.com/youtube/answer/1311392",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；YouTube channel monetization policies - YouTube Help"
+    },
+    {
+      "id": "blender-open-movies",
+      "title": "Blender Studio Films",
+      "url": "https://studio.blender.org/films/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Films - Blender Studio"
+    },
+    {
+      "id": "kdp-content",
+      "title": "Kindle Direct Publishing Content Guidelines",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200672390",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Content Guidelines"
+    },
+    {
+      "id": "wipo-copyright",
+      "title": "Copyright",
+      "url": "https://www.wipo.int/en/web/copyright",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Copyright"
+    },
+    {
+      "id": "steamworks-docs",
+      "title": "Steamworks Documentation",
+      "url": "https://partner.steamgames.com/doc/home",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Documentation Home Page (Steamworks Documentation)"
+    },
+    {
+      "id": "itch-creators",
+      "title": "itch.io · Your first project page",
+      "url": "https://itch.io/docs/creators/getting-started",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "本轮已通过Web读取官方正文；旧目录入口404已修复。"
+    },
+    {
+      "id": "krita-manual",
+      "title": "Krita Manual",
+      "url": "https://docs.krita.org/en/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Welcome to the Krita 5.3 Manual! — Krita Manual 5.3.0 documentation"
+    },
+    {
+      "id": "inkscape-learn",
+      "title": "Learn Inkscape",
+      "url": "https://inkscape.org/learn/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Learn | Inkscape"
+    },
+    {
+      "id": "blender-manual",
+      "title": "Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Blender 5.3 Manual"
+    },
+    {
+      "id": "printables",
+      "title": "Printables · 三维打印模型社区",
+      "url": "https://www.printables.com/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "命令行直访403；本轮Web读取了官方页面正文。"
+    },
+    {
+      "id": "who-five-keys",
+      "title": "Five Keys to Safer Food Manual",
+      "url": "https://www.who.int/publications/i/item/9789241594639",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Five keys to safer food manual"
+    },
+    {
+      "id": "fao-ghp",
+      "title": "Good Hygiene Practices and HACCP Toolbox",
+      "url": "https://www.fao.org/good-hygiene-practices-haccp-toolbox/en",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Home | GHP and HACCP Toolbox | FAO"
+    },
+    {
+      "id": "b-rover",
+      "title": "Rover · 宠物照护安全与社区责任",
+      "url": "https://www.rover.com/blog/safety/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "Web读取官方正文179行；已替换旧入口。"
+    },
+    {
+      "id": "b-petsit",
+      "title": "Pet Sitters International",
+      "url": "https://www.petsit.com/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Pet Sitters International, the leading pet-sitter association"
+    },
+    {
+      "id": "b-who-icope",
+      "title": "Integrated care for older people (ICOPE)",
+      "url": "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/ageing-and-health/integrated-care-for-older-people-icope",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Ageing and Health"
+    },
+    {
+      "id": "b-cdc-steadi",
+      "title": "STEADI — Older Adult Fall Prevention",
+      "url": "https://www.cdc.gov/steadi/about/index.html",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；About STEADI | STEADI - Older Adult Fall Prevention | CDC"
+    },
+    {
+      "id": "b-eventbrite-guidelines",
+      "title": "Eventbrite Community Guidelines",
+      "url": "https://www.eventbrite.com/help/en-us/articles/105269/community-guidelines/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Eventbrite"
+    },
+    {
+      "id": "b-who-pfa",
+      "title": "Psychological first aid: Guide for field workers",
+      "url": "https://www.who.int/publications/i/item/9789241548205",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Psychological first aid: Guide for field workers"
+    },
+    {
+      "id": "b-ifixit",
+      "title": "iFixit Repair Guides",
+      "url": "https://www.ifixit.com/Guide",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Repair Manuals for Every Thing - iFixit"
+    },
+    {
+      "id": "b-nist-media",
+      "title": "NIST SP 800-88 Revision 2 — Guidelines for Media Sanitization",
+      "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；SP 800-88 Rev. 2, Guidelines for Media Sanitization | CSRC"
+    },
+    {
+      "id": "b-shopify-dropshipping",
+      "title": "Shopify · 代发经营说明",
+      "url": "https://help.shopify.com/en/manual/products/dropshipping",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "命令行直访403；Web读取官方正文34行。"
+    },
+    {
+      "id": "b-ftc-endorsements",
+      "title": "Endorsements, Influencers, and Reviews",
+      "url": "https://www.ftc.gov/business-guidance/advertising-marketing/endorsements-influencers-reviews",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Endorsements, Influencers, and Reviews | Federal Trade Commission"
+    },
+    {
+      "id": "b-buildingsmart-ifc",
+      "title": "Industry Foundation Classes (IFC)",
+      "url": "https://technical.buildingsmart.org/standards/ifc/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Industry Foundation Classes (IFC) - buildingSMART Technical"
+    },
+    {
+      "id": "b-airbnb-help",
+      "title": "Airbnb Help Center",
+      "url": "https://www.airbnb.com/help",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Airbnb: Vacation Rentals, Cabins, Beach Houses, Unique Homes & Experiences"
+    },
+    {
+      "id": "b-fao-eagriculture",
+      "title": "FAO e-Agriculture",
+      "url": "https://www.fao.org/e-agriculture/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Homepage | e-Agriculture | Food and Agriculture Organization of the United Nations"
+    },
+    {
+      "id": "b-faa-commercial-uas",
+      "title": "FAA — Commercial Operators Including Part 107",
+      "url": "https://www.faa.gov/uas/commercial_operators",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Certificated Remote Pilots including Commercial Operators | Federal Aviation Administration"
+    },
+    {
+      "id": "b-ndsa-levels",
+      "title": "Levels of Digital Preservation",
+      "url": "https://ndsa.org/publications/levels-of-digital-preservation/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Levels of Digital Preservation"
+    },
+    {
+      "id": "b-apple-legacy",
+      "title": "Add a Legacy Contact for your Apple Account",
+      "url": "https://support.apple.com/en-us/102631",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；How to add a Legacy Contact for your Apple Account - Apple Support"
+    },
+    {
+      "id": "b-iaopc",
+      "title": "IAOPCC · 宠物善后伦理守则",
+      "url": "https://cdn.ymaws.com/www.iaopc.com/resource/resmgr/code_of_ethics_edited.pdf",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "本轮Web读取官方1页PDF；原主页403。"
+    },
+    {
+      "id": "b-iaahpc",
+      "title": "International Association for Animal Hospice and Palliative Care",
+      "url": "https://iaahpc.org/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Veterinary Hospice Membership | IAAHPC"
+    },
+    {
+      "id": "b-cc-licenses",
+      "title": "Creative Commons — Licenses",
+      "url": "https://creativecommons.org/share-your-work/cclicenses/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Sharing Openly, Sharing Globally - Creative Commons"
+    },
+    {
+      "id": "b-gumroad-help",
+      "title": "Gumroad Help Center",
+      "url": "https://gumroad.com/help",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Gumroad Help Center"
+    },
+    {
+      "id": "b-adobe-design",
+      "title": "Adobe — Graphic Design",
+      "url": "https://www.adobe.com/creativecloud/design.html",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Industry-leading graphic design apps for designers | Adobe"
+    },
+    {
+      "id": "b-nvidia-groot",
+      "title": "Building a Synthetic Motion Generation Pipeline for Humanoid Robot Learning",
+      "url": "https://developer.nvidia.com/blog/building-a-synthetic-motion-generation-pipeline-for-humanoid-robot-learning/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；Building a Synthetic Motion Generation Pipeline for Humanoid Robot Learning | NVIDIA Technical Blog"
+    },
+    {
+      "id": "b-openxr",
+      "title": "OpenXR Overview and Specification",
+      "url": "https://www.khronos.org/openxr/",
+      "checkedAt": "2026-12-13",
+      "verified": true,
+      "verificationNote": "已读取原始页面正文；OpenXR - High-performance access to AR and VR —collectively known as XR— platforms and devices"
+    }
+  ]
+}
