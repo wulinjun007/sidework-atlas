@@ -1,0 +1,37 @@
+{
+  "checked_on": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "site": "https://wulinjun007.github.io/sidework-atlas/",
+  "repository": "https://github.com/wulinjun007/sidework-atlas",
+  "hosting": "GitHub Pages: main /",
+  "external_cost_cny": 0,
+  "content": {
+    "modes": 10,
+    "cases": 16,
+    "sources": 26,
+    "github_top20": 20,
+    "readmes_deep_read": 5
+  },
+  "passed": [
+    "GitHub repository creation visibly confirmed through authorized Chrome login",
+    "Remote code push verified",
+    "Pages status built",
+    "Seven online assets HTTP 200 and byte-identical to local",
+    "Chrome desktop homepage visual review",
+    "Chrome Xianyu filter and detail reading",
+    "Escape close restores focus",
+    "Online research prompt copied with visible success feedback",
+    "375px and 768px Chrome responsive homepage visual review",
+    "Actual application logic tested using a minimal DOM mock including invalid input and clipboard fallback",
+    "Modal internal navigation regression repaired and retested",
+    "Accessible dialog title added"
+  ],
+  "unverified": [
+    "Real mobile hardware",
+    "Every external link long-term availability",
+    "Private creator financial accounts and total hours",
+    "Representative platform-wide success/failure rate",
+    "User aesthetic acceptance"
+  ],
+  "evidence_limits": "Purposefully selected case library, not a cohort sample. No profit or success rate derived from engagement, GMV or course sales."
+}
